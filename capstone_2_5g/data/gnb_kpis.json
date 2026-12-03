@@ -1,5 +1,7023 @@
 [
-  {"cell_id": "GNB-BLR-01", "prb_pct": 62.4, "sinr_db": 18.2, "bler_pct": 1.8, "status": "ok"},
-  {"cell_id": "GNB-BLR-02", "prb_pct": 94.1, "sinr_db": 1.4, "bler_pct": 14.6, "status": "congestion_interference"},
-  {"cell_id": "GNB-BLR-03", "prb_pct": 58.0, "sinr_db": 16.5, "bler_pct": 2.4, "status": "ok"}
+  {
+    "cell_id": "GNB-BLR-0001",
+    "prb_pct": 63.9,
+    "sinr_db": 2.5,
+    "bler_pct": 27.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0002",
+    "prb_pct": 22.9,
+    "sinr_db": 74.4,
+    "bler_pct": 6.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0003",
+    "prb_pct": 89.2,
+    "sinr_db": 8.7,
+    "bler_pct": 42.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0004",
+    "prb_pct": 7.4,
+    "sinr_db": 24.2,
+    "bler_pct": 5.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0005",
+    "prb_pct": 2.7,
+    "sinr_db": 19.9,
+    "bler_pct": 65.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0006",
+    "prb_pct": 48.6,
+    "sinr_db": 24.4,
+    "bler_pct": 5.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0007",
+    "prb_pct": 80.9,
+    "sinr_db": 0.6,
+    "bler_pct": 80.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0008",
+    "prb_pct": 60.9,
+    "sinr_db": 36.0,
+    "bler_pct": 1.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0009",
+    "prb_pct": 95.7,
+    "sinr_db": 33.7,
+    "bler_pct": 9.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0010",
+    "prb_pct": 12.7,
+    "sinr_db": 85.2,
+    "bler_pct": 6.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0011",
+    "prb_pct": 80.7,
+    "sinr_db": 73.0,
+    "bler_pct": 53.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0012",
+    "prb_pct": 82.8,
+    "sinr_db": 39.7,
+    "bler_pct": 5.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0013",
+    "prb_pct": 82.9,
+    "sinr_db": 61.9,
+    "bler_pct": 86.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0014",
+    "prb_pct": 51.2,
+    "sinr_db": 71.3,
+    "bler_pct": 0.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0015",
+    "prb_pct": 22.8,
+    "sinr_db": 28.9,
+    "bler_pct": 8.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0016",
+    "prb_pct": 23.6,
+    "sinr_db": 12.8,
+    "bler_pct": 2.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0017",
+    "prb_pct": 63.6,
+    "sinr_db": 36.5,
+    "bler_pct": 37.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0018",
+    "prb_pct": 21.8,
+    "sinr_db": 28.9,
+    "bler_pct": 9.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0019",
+    "prb_pct": 64.8,
+    "sinr_db": 60.9,
+    "bler_pct": 17.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0020",
+    "prb_pct": 63.3,
+    "sinr_db": 18.9,
+    "bler_pct": 3.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0021",
+    "prb_pct": 99.0,
+    "sinr_db": 64.0,
+    "bler_pct": 55.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0022",
+    "prb_pct": 59.8,
+    "sinr_db": 84.8,
+    "bler_pct": 7.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0023",
+    "prb_pct": 22.9,
+    "sinr_db": 3.2,
+    "bler_pct": 31.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0024",
+    "prb_pct": 26.4,
+    "sinr_db": 23.5,
+    "bler_pct": 9.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0025",
+    "prb_pct": 87.6,
+    "sinr_db": 31.5,
+    "bler_pct": 65.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0026",
+    "prb_pct": 36.7,
+    "sinr_db": 91.7,
+    "bler_pct": 4.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0027",
+    "prb_pct": 26.5,
+    "sinr_db": 24.7,
+    "bler_pct": 56.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0028",
+    "prb_pct": 26.0,
+    "sinr_db": 59.7,
+    "bler_pct": 9.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0029",
+    "prb_pct": 39.9,
+    "sinr_db": 21.9,
+    "bler_pct": 99.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0030",
+    "prb_pct": 45.8,
+    "sinr_db": 11.8,
+    "bler_pct": 0.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0031",
+    "prb_pct": 11.0,
+    "sinr_db": 62.7,
+    "bler_pct": 79.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0032",
+    "prb_pct": 38.8,
+    "sinr_db": 9.2,
+    "bler_pct": 3.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0033",
+    "prb_pct": 99.6,
+    "sinr_db": 52.9,
+    "bler_pct": 97.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0034",
+    "prb_pct": 73.9,
+    "sinr_db": 4.1,
+    "bler_pct": 7.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0035",
+    "prb_pct": 68.2,
+    "sinr_db": 53.7,
+    "bler_pct": 26.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0036",
+    "prb_pct": 56.3,
+    "sinr_db": 13.8,
+    "bler_pct": 4.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0037",
+    "prb_pct": 45.4,
+    "sinr_db": 95.4,
+    "bler_pct": 87.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0038",
+    "prb_pct": 26.1,
+    "sinr_db": 51.6,
+    "bler_pct": 1.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0039",
+    "prb_pct": 91.3,
+    "sinr_db": 87.1,
+    "bler_pct": 29.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0040",
+    "prb_pct": 56.1,
+    "sinr_db": 62.1,
+    "bler_pct": 1.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0041",
+    "prb_pct": 76.3,
+    "sinr_db": 53.9,
+    "bler_pct": 77.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0042",
+    "prb_pct": 47.4,
+    "sinr_db": 3.1,
+    "bler_pct": 3.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0043",
+    "prb_pct": 1.9,
+    "sinr_db": 92.9,
+    "bler_pct": 87.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0044",
+    "prb_pct": 71.5,
+    "sinr_db": 32.8,
+    "bler_pct": 0.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0045",
+    "prb_pct": 87.8,
+    "sinr_db": 94.7,
+    "bler_pct": 8.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0046",
+    "prb_pct": 43.9,
+    "sinr_db": 9.7,
+    "bler_pct": 7.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0047",
+    "prb_pct": 76.6,
+    "sinr_db": 12.8,
+    "bler_pct": 47.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0048",
+    "prb_pct": 49.0,
+    "sinr_db": 28.7,
+    "bler_pct": 8.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0049",
+    "prb_pct": 42.3,
+    "sinr_db": 21.2,
+    "bler_pct": 53.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0050",
+    "prb_pct": 63.4,
+    "sinr_db": 22.5,
+    "bler_pct": 3.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0051",
+    "prb_pct": 99.5,
+    "sinr_db": 65.0,
+    "bler_pct": 43.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0052",
+    "prb_pct": 46.4,
+    "sinr_db": 14.7,
+    "bler_pct": 2.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0053",
+    "prb_pct": 33.8,
+    "sinr_db": 58.8,
+    "bler_pct": 23.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0054",
+    "prb_pct": 22.6,
+    "sinr_db": 9.9,
+    "bler_pct": 6.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0055",
+    "prb_pct": 22.9,
+    "sinr_db": 90.5,
+    "bler_pct": 86.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0056",
+    "prb_pct": 10.7,
+    "sinr_db": 26.1,
+    "bler_pct": 6.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0057",
+    "prb_pct": 21.4,
+    "sinr_db": 13.2,
+    "bler_pct": 93.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0058",
+    "prb_pct": 50.7,
+    "sinr_db": 48.8,
+    "bler_pct": 7.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0059",
+    "prb_pct": 80.7,
+    "sinr_db": 19.0,
+    "bler_pct": 9.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0060",
+    "prb_pct": 39.5,
+    "sinr_db": 44.1,
+    "bler_pct": 4.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0061",
+    "prb_pct": 72.9,
+    "sinr_db": 67.3,
+    "bler_pct": 98.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0062",
+    "prb_pct": 12.9,
+    "sinr_db": 42.1,
+    "bler_pct": 3.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0063",
+    "prb_pct": 86.2,
+    "sinr_db": 24.9,
+    "bler_pct": 19.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0064",
+    "prb_pct": 40.9,
+    "sinr_db": 43.9,
+    "bler_pct": 2.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0065",
+    "prb_pct": 25.0,
+    "sinr_db": 92.3,
+    "bler_pct": 44.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0066",
+    "prb_pct": 73.9,
+    "sinr_db": 56.4,
+    "bler_pct": 0.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0067",
+    "prb_pct": 99.9,
+    "sinr_db": 83.6,
+    "bler_pct": 96.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0068",
+    "prb_pct": 79.1,
+    "sinr_db": 85.3,
+    "bler_pct": 1.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0069",
+    "prb_pct": 48.6,
+    "sinr_db": 21.4,
+    "bler_pct": 40.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0070",
+    "prb_pct": 9.7,
+    "sinr_db": 39.8,
+    "bler_pct": 9.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0071",
+    "prb_pct": 26.5,
+    "sinr_db": 78.4,
+    "bler_pct": 45.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0072",
+    "prb_pct": 38.8,
+    "sinr_db": 95.9,
+    "bler_pct": 10.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0073",
+    "prb_pct": 55.6,
+    "sinr_db": 71.8,
+    "bler_pct": 15.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0074",
+    "prb_pct": 28.7,
+    "sinr_db": 97.0,
+    "bler_pct": 5.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0075",
+    "prb_pct": 54.2,
+    "sinr_db": 74.8,
+    "bler_pct": 5.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0076",
+    "prb_pct": 51.7,
+    "sinr_db": 51.8,
+    "bler_pct": 8.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0077",
+    "prb_pct": 15.7,
+    "sinr_db": 96.1,
+    "bler_pct": 8.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0078",
+    "prb_pct": 19.9,
+    "sinr_db": 60.7,
+    "bler_pct": 6.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0079",
+    "prb_pct": 23.5,
+    "sinr_db": 12.0,
+    "bler_pct": 89.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0080",
+    "prb_pct": 24.7,
+    "sinr_db": 60.7,
+    "bler_pct": 6.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0081",
+    "prb_pct": 41.9,
+    "sinr_db": 58.4,
+    "bler_pct": 52.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0082",
+    "prb_pct": 79.8,
+    "sinr_db": 22.8,
+    "bler_pct": 7.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0083",
+    "prb_pct": 23.9,
+    "sinr_db": 39.6,
+    "bler_pct": 67.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0084",
+    "prb_pct": 29.0,
+    "sinr_db": 33.7,
+    "bler_pct": 7.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0085",
+    "prb_pct": 7.3,
+    "sinr_db": 45.8,
+    "bler_pct": 99.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0086",
+    "prb_pct": 84.7,
+    "sinr_db": 10.1,
+    "bler_pct": 2.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0087",
+    "prb_pct": 26.5,
+    "sinr_db": 93.3,
+    "bler_pct": 88.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0088",
+    "prb_pct": 75.3,
+    "sinr_db": 38.8,
+    "bler_pct": 1.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0089",
+    "prb_pct": 83.4,
+    "sinr_db": 70.4,
+    "bler_pct": 61.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0090",
+    "prb_pct": 84.0,
+    "sinr_db": 66.4,
+    "bler_pct": 0.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0091",
+    "prb_pct": 81.7,
+    "sinr_db": 29.9,
+    "bler_pct": 66.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0092",
+    "prb_pct": 80.1,
+    "sinr_db": 16.0,
+    "bler_pct": 1.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0093",
+    "prb_pct": 10.7,
+    "sinr_db": 55.3,
+    "bler_pct": 27.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0094",
+    "prb_pct": 53.4,
+    "sinr_db": 72.6,
+    "bler_pct": 2.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0095",
+    "prb_pct": 63.4,
+    "sinr_db": 26.4,
+    "bler_pct": 48.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0096",
+    "prb_pct": 77.4,
+    "sinr_db": 85.1,
+    "bler_pct": 0.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0097",
+    "prb_pct": 42.4,
+    "sinr_db": 27.7,
+    "bler_pct": 0.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0098",
+    "prb_pct": 66.7,
+    "sinr_db": 64.8,
+    "bler_pct": 2.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0099",
+    "prb_pct": 74.1,
+    "sinr_db": 55.2,
+    "bler_pct": 42.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0100",
+    "prb_pct": 5.8,
+    "sinr_db": 10.3,
+    "bler_pct": 8.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0101",
+    "prb_pct": 90.4,
+    "sinr_db": 54.6,
+    "bler_pct": 83.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0102",
+    "prb_pct": 51.6,
+    "sinr_db": 17.4,
+    "bler_pct": 1.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0103",
+    "prb_pct": 30.8,
+    "sinr_db": 89.9,
+    "bler_pct": 79.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0104",
+    "prb_pct": 73.9,
+    "sinr_db": 90.2,
+    "bler_pct": 2.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0105",
+    "prb_pct": 25.0,
+    "sinr_db": 10.3,
+    "bler_pct": 78.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0106",
+    "prb_pct": 75.7,
+    "sinr_db": 42.4,
+    "bler_pct": 6.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0107",
+    "prb_pct": 15.5,
+    "sinr_db": 93.0,
+    "bler_pct": 86.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0108",
+    "prb_pct": 83.1,
+    "sinr_db": 81.6,
+    "bler_pct": 8.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0109",
+    "prb_pct": 2.5,
+    "sinr_db": 73.7,
+    "bler_pct": 33.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0110",
+    "prb_pct": 79.5,
+    "sinr_db": 80.8,
+    "bler_pct": 8.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0111",
+    "prb_pct": 81.1,
+    "sinr_db": 26.7,
+    "bler_pct": 78.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0112",
+    "prb_pct": 13.6,
+    "sinr_db": 87.6,
+    "bler_pct": 8.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0113",
+    "prb_pct": 22.2,
+    "sinr_db": 81.7,
+    "bler_pct": 46.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0114",
+    "prb_pct": 29.4,
+    "sinr_db": 80.1,
+    "bler_pct": 2.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0115",
+    "prb_pct": 2.4,
+    "sinr_db": 19.3,
+    "bler_pct": 32.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0116",
+    "prb_pct": 74.1,
+    "sinr_db": 96.8,
+    "bler_pct": 2.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0117",
+    "prb_pct": 64.1,
+    "sinr_db": 40.0,
+    "bler_pct": 98.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0118",
+    "prb_pct": 47.9,
+    "sinr_db": 94.1,
+    "bler_pct": 1.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0119",
+    "prb_pct": 97.0,
+    "sinr_db": 17.9,
+    "bler_pct": 96.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0120",
+    "prb_pct": 26.2,
+    "sinr_db": 13.5,
+    "bler_pct": 4.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0121",
+    "prb_pct": 72.9,
+    "sinr_db": 31.4,
+    "bler_pct": 60.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0122",
+    "prb_pct": 45.9,
+    "sinr_db": 40.4,
+    "bler_pct": 5.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0123",
+    "prb_pct": 25.5,
+    "sinr_db": 70.9,
+    "bler_pct": 0.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0124",
+    "prb_pct": 79.0,
+    "sinr_db": 55.2,
+    "bler_pct": 7.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0125",
+    "prb_pct": 74.2,
+    "sinr_db": 67.1,
+    "bler_pct": 36.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0126",
+    "prb_pct": 10.6,
+    "sinr_db": 67.4,
+    "bler_pct": 3.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0127",
+    "prb_pct": 31.4,
+    "sinr_db": 84.8,
+    "bler_pct": 72.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0128",
+    "prb_pct": 29.0,
+    "sinr_db": 33.0,
+    "bler_pct": 4.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0129",
+    "prb_pct": 40.2,
+    "sinr_db": 29.6,
+    "bler_pct": 12.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0130",
+    "prb_pct": 38.6,
+    "sinr_db": 94.2,
+    "bler_pct": 6.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0131",
+    "prb_pct": 90.3,
+    "sinr_db": 61.6,
+    "bler_pct": 30.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0132",
+    "prb_pct": 48.8,
+    "sinr_db": 3.0,
+    "bler_pct": 2.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0133",
+    "prb_pct": 43.0,
+    "sinr_db": 58.0,
+    "bler_pct": 65.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0134",
+    "prb_pct": 42.2,
+    "sinr_db": 45.9,
+    "bler_pct": 2.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0135",
+    "prb_pct": 47.3,
+    "sinr_db": 90.1,
+    "bler_pct": 79.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0136",
+    "prb_pct": 18.6,
+    "sinr_db": 11.2,
+    "bler_pct": 5.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0137",
+    "prb_pct": 63.3,
+    "sinr_db": 33.5,
+    "bler_pct": 81.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0138",
+    "prb_pct": 65.1,
+    "sinr_db": 68.3,
+    "bler_pct": 2.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0139",
+    "prb_pct": 19.9,
+    "sinr_db": 2.4,
+    "bler_pct": 24.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0140",
+    "prb_pct": 43.0,
+    "sinr_db": 85.4,
+    "bler_pct": 0.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0141",
+    "prb_pct": 41.4,
+    "sinr_db": 63.0,
+    "bler_pct": 19.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0142",
+    "prb_pct": 60.7,
+    "sinr_db": 51.0,
+    "bler_pct": 2.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0143",
+    "prb_pct": 65.6,
+    "sinr_db": 0.6,
+    "bler_pct": 75.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0144",
+    "prb_pct": 66.6,
+    "sinr_db": 13.3,
+    "bler_pct": 4.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0145",
+    "prb_pct": 17.6,
+    "sinr_db": 95.8,
+    "bler_pct": 51.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0146",
+    "prb_pct": 9.0,
+    "sinr_db": 27.2,
+    "bler_pct": 8.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0147",
+    "prb_pct": 45.6,
+    "sinr_db": 80.1,
+    "bler_pct": 66.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0148",
+    "prb_pct": 84.0,
+    "sinr_db": 60.8,
+    "bler_pct": 9.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0149",
+    "prb_pct": 89.1,
+    "sinr_db": 61.3,
+    "bler_pct": 71.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0150",
+    "prb_pct": 45.4,
+    "sinr_db": 83.6,
+    "bler_pct": 5.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0151",
+    "prb_pct": 89.7,
+    "sinr_db": 74.4,
+    "bler_pct": 47.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0152",
+    "prb_pct": 25.7,
+    "sinr_db": 27.0,
+    "bler_pct": 6.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0153",
+    "prb_pct": 76.6,
+    "sinr_db": 52.1,
+    "bler_pct": 62.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0154",
+    "prb_pct": 27.0,
+    "sinr_db": 10.5,
+    "bler_pct": 2.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0155",
+    "prb_pct": 27.2,
+    "sinr_db": 32.0,
+    "bler_pct": 54.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0156",
+    "prb_pct": 16.1,
+    "sinr_db": 25.4,
+    "bler_pct": 6.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0157",
+    "prb_pct": 70.6,
+    "sinr_db": 6.4,
+    "bler_pct": 40.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0158",
+    "prb_pct": 48.4,
+    "sinr_db": 43.3,
+    "bler_pct": 2.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0159",
+    "prb_pct": 42.0,
+    "sinr_db": 90.5,
+    "bler_pct": 58.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0160",
+    "prb_pct": 60.6,
+    "sinr_db": 86.1,
+    "bler_pct": 7.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0161",
+    "prb_pct": 38.0,
+    "sinr_db": 0.6,
+    "bler_pct": 35.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0162",
+    "prb_pct": 65.3,
+    "sinr_db": 85.8,
+    "bler_pct": 9.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0163",
+    "prb_pct": 41.9,
+    "sinr_db": 74.8,
+    "bler_pct": 54.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0164",
+    "prb_pct": 53.3,
+    "sinr_db": 24.4,
+    "bler_pct": 2.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0165",
+    "prb_pct": 43.6,
+    "sinr_db": 2.9,
+    "bler_pct": 33.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0166",
+    "prb_pct": 59.3,
+    "sinr_db": 42.2,
+    "bler_pct": 1.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0167",
+    "prb_pct": 46.7,
+    "sinr_db": 12.8,
+    "bler_pct": 62.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0168",
+    "prb_pct": 7.2,
+    "sinr_db": 41.2,
+    "bler_pct": 5.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0169",
+    "prb_pct": 2.7,
+    "sinr_db": 64.3,
+    "bler_pct": 13.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0170",
+    "prb_pct": 41.9,
+    "sinr_db": 7.9,
+    "bler_pct": 3.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0171",
+    "prb_pct": 21.2,
+    "sinr_db": 32.7,
+    "bler_pct": 76.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0172",
+    "prb_pct": 35.3,
+    "sinr_db": 75.9,
+    "bler_pct": 8.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0173",
+    "prb_pct": 25.2,
+    "sinr_db": 8.2,
+    "bler_pct": 1.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0174",
+    "prb_pct": 48.2,
+    "sinr_db": 100.0,
+    "bler_pct": 3.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0175",
+    "prb_pct": 65.0,
+    "sinr_db": 78.1,
+    "bler_pct": 65.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0176",
+    "prb_pct": 65.3,
+    "sinr_db": 95.1,
+    "bler_pct": 2.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0177",
+    "prb_pct": 2.0,
+    "sinr_db": 15.2,
+    "bler_pct": 12.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0178",
+    "prb_pct": 58.6,
+    "sinr_db": 57.7,
+    "bler_pct": 2.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0179",
+    "prb_pct": 69.9,
+    "sinr_db": 76.7,
+    "bler_pct": 16.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0180",
+    "prb_pct": 53.6,
+    "sinr_db": 75.5,
+    "bler_pct": 1.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0181",
+    "prb_pct": 81.9,
+    "sinr_db": 96.5,
+    "bler_pct": 10.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0182",
+    "prb_pct": 7.1,
+    "sinr_db": 33.3,
+    "bler_pct": 6.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0183",
+    "prb_pct": 95.8,
+    "sinr_db": 39.7,
+    "bler_pct": 71.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0184",
+    "prb_pct": 11.1,
+    "sinr_db": 70.0,
+    "bler_pct": 6.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0185",
+    "prb_pct": 10.2,
+    "sinr_db": 77.2,
+    "bler_pct": 85.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0186",
+    "prb_pct": 53.0,
+    "sinr_db": 14.7,
+    "bler_pct": 9.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0187",
+    "prb_pct": 78.3,
+    "sinr_db": 34.7,
+    "bler_pct": 42.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0188",
+    "prb_pct": 34.6,
+    "sinr_db": 52.1,
+    "bler_pct": 3.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0189",
+    "prb_pct": 85.0,
+    "sinr_db": 82.2,
+    "bler_pct": 10.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0190",
+    "prb_pct": 81.9,
+    "sinr_db": 64.7,
+    "bler_pct": 8.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0191",
+    "prb_pct": 70.7,
+    "sinr_db": 43.5,
+    "bler_pct": 73.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0192",
+    "prb_pct": 82.2,
+    "sinr_db": 29.2,
+    "bler_pct": 8.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0193",
+    "prb_pct": 53.8,
+    "sinr_db": 48.3,
+    "bler_pct": 43.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0194",
+    "prb_pct": 63.5,
+    "sinr_db": 29.0,
+    "bler_pct": 8.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0195",
+    "prb_pct": 83.1,
+    "sinr_db": 8.7,
+    "bler_pct": 88.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0196",
+    "prb_pct": 24.5,
+    "sinr_db": 48.1,
+    "bler_pct": 6.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0197",
+    "prb_pct": 37.9,
+    "sinr_db": 2.9,
+    "bler_pct": 85.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0198",
+    "prb_pct": 19.5,
+    "sinr_db": 23.6,
+    "bler_pct": 8.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0199",
+    "prb_pct": 34.0,
+    "sinr_db": 88.0,
+    "bler_pct": 70.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0200",
+    "prb_pct": 27.1,
+    "sinr_db": 4.0,
+    "bler_pct": 9.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0201",
+    "prb_pct": 8.6,
+    "sinr_db": 72.0,
+    "bler_pct": 48.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0202",
+    "prb_pct": 65.7,
+    "sinr_db": 70.0,
+    "bler_pct": 6.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0203",
+    "prb_pct": 49.1,
+    "sinr_db": 79.3,
+    "bler_pct": 9.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0204",
+    "prb_pct": 22.7,
+    "sinr_db": 70.1,
+    "bler_pct": 3.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0205",
+    "prb_pct": 58.2,
+    "sinr_db": 47.3,
+    "bler_pct": 53.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0206",
+    "prb_pct": 39.0,
+    "sinr_db": 75.4,
+    "bler_pct": 3.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0207",
+    "prb_pct": 70.3,
+    "sinr_db": 27.1,
+    "bler_pct": 25.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0208",
+    "prb_pct": 14.7,
+    "sinr_db": 21.7,
+    "bler_pct": 1.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0209",
+    "prb_pct": 53.6,
+    "sinr_db": 76.2,
+    "bler_pct": 18.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0210",
+    "prb_pct": 22.3,
+    "sinr_db": 50.0,
+    "bler_pct": 7.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0211",
+    "prb_pct": 97.7,
+    "sinr_db": 52.5,
+    "bler_pct": 28.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0212",
+    "prb_pct": 13.0,
+    "sinr_db": 21.8,
+    "bler_pct": 2.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0213",
+    "prb_pct": 17.9,
+    "sinr_db": 1.4,
+    "bler_pct": 53.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0214",
+    "prb_pct": 26.9,
+    "sinr_db": 97.5,
+    "bler_pct": 5.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0215",
+    "prb_pct": 69.7,
+    "sinr_db": 12.6,
+    "bler_pct": 86.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0216",
+    "prb_pct": 44.3,
+    "sinr_db": 87.7,
+    "bler_pct": 5.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0217",
+    "prb_pct": 46.9,
+    "sinr_db": 44.0,
+    "bler_pct": 18.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0218",
+    "prb_pct": 9.1,
+    "sinr_db": 94.3,
+    "bler_pct": 4.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0219",
+    "prb_pct": 82.2,
+    "sinr_db": 40.1,
+    "bler_pct": 7.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0220",
+    "prb_pct": 55.4,
+    "sinr_db": 8.2,
+    "bler_pct": 1.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0221",
+    "prb_pct": 56.3,
+    "sinr_db": 30.4,
+    "bler_pct": 99.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0222",
+    "prb_pct": 14.5,
+    "sinr_db": 77.2,
+    "bler_pct": 6.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0223",
+    "prb_pct": 79.1,
+    "sinr_db": 22.6,
+    "bler_pct": 52.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0224",
+    "prb_pct": 41.0,
+    "sinr_db": 45.9,
+    "bler_pct": 8.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0225",
+    "prb_pct": 99.0,
+    "sinr_db": 30.5,
+    "bler_pct": 62.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0226",
+    "prb_pct": 53.8,
+    "sinr_db": 74.8,
+    "bler_pct": 9.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0227",
+    "prb_pct": 20.8,
+    "sinr_db": 21.1,
+    "bler_pct": 66.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0228",
+    "prb_pct": 17.6,
+    "sinr_db": 19.9,
+    "bler_pct": 0.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0229",
+    "prb_pct": 0.3,
+    "sinr_db": 45.1,
+    "bler_pct": 59.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0230",
+    "prb_pct": 28.3,
+    "sinr_db": 25.5,
+    "bler_pct": 7.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0231",
+    "prb_pct": 70.3,
+    "sinr_db": 45.4,
+    "bler_pct": 68.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0232",
+    "prb_pct": 78.9,
+    "sinr_db": 79.4,
+    "bler_pct": 6.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0233",
+    "prb_pct": 66.1,
+    "sinr_db": 93.4,
+    "bler_pct": 42.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0234",
+    "prb_pct": 48.6,
+    "sinr_db": 65.8,
+    "bler_pct": 9.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0235",
+    "prb_pct": 82.7,
+    "sinr_db": 7.1,
+    "bler_pct": 16.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0236",
+    "prb_pct": 29.6,
+    "sinr_db": 75.6,
+    "bler_pct": 5.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0237",
+    "prb_pct": 28.9,
+    "sinr_db": 12.4,
+    "bler_pct": 68.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0238",
+    "prb_pct": 61.0,
+    "sinr_db": 94.4,
+    "bler_pct": 5.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0239",
+    "prb_pct": 49.4,
+    "sinr_db": 8.0,
+    "bler_pct": 4.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0240",
+    "prb_pct": 39.6,
+    "sinr_db": 34.3,
+    "bler_pct": 2.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0241",
+    "prb_pct": 9.1,
+    "sinr_db": 96.2,
+    "bler_pct": 83.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0242",
+    "prb_pct": 51.0,
+    "sinr_db": 95.2,
+    "bler_pct": 10.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0243",
+    "prb_pct": 67.2,
+    "sinr_db": 27.0,
+    "bler_pct": 4.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0244",
+    "prb_pct": 65.5,
+    "sinr_db": 48.6,
+    "bler_pct": 6.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0245",
+    "prb_pct": 91.6,
+    "sinr_db": 18.1,
+    "bler_pct": 58.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0246",
+    "prb_pct": 55.8,
+    "sinr_db": 50.7,
+    "bler_pct": 0.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0247",
+    "prb_pct": 34.8,
+    "sinr_db": 33.3,
+    "bler_pct": 67.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0248",
+    "prb_pct": 73.6,
+    "sinr_db": 35.0,
+    "bler_pct": 6.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0249",
+    "prb_pct": 28.8,
+    "sinr_db": 94.5,
+    "bler_pct": 81.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0250",
+    "prb_pct": 49.0,
+    "sinr_db": 47.1,
+    "bler_pct": 3.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0251",
+    "prb_pct": 32.3,
+    "sinr_db": 97.0,
+    "bler_pct": 40.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0252",
+    "prb_pct": 46.2,
+    "sinr_db": 98.8,
+    "bler_pct": 6.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0253",
+    "prb_pct": 54.3,
+    "sinr_db": 41.3,
+    "bler_pct": 18.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0254",
+    "prb_pct": 33.9,
+    "sinr_db": 76.4,
+    "bler_pct": 6.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0255",
+    "prb_pct": 76.0,
+    "sinr_db": 20.4,
+    "bler_pct": 54.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0256",
+    "prb_pct": 79.2,
+    "sinr_db": 45.5,
+    "bler_pct": 7.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0257",
+    "prb_pct": 12.1,
+    "sinr_db": 97.3,
+    "bler_pct": 60.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0258",
+    "prb_pct": 24.1,
+    "sinr_db": 18.4,
+    "bler_pct": 5.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0259",
+    "prb_pct": 55.2,
+    "sinr_db": 9.3,
+    "bler_pct": 99.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0260",
+    "prb_pct": 78.0,
+    "sinr_db": 47.8,
+    "bler_pct": 1.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0261",
+    "prb_pct": 83.2,
+    "sinr_db": 49.8,
+    "bler_pct": 71.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0262",
+    "prb_pct": 45.7,
+    "sinr_db": 29.5,
+    "bler_pct": 8.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0263",
+    "prb_pct": 98.0,
+    "sinr_db": 24.4,
+    "bler_pct": 55.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0264",
+    "prb_pct": 35.7,
+    "sinr_db": 92.4,
+    "bler_pct": 5.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0265",
+    "prb_pct": 87.9,
+    "sinr_db": 86.4,
+    "bler_pct": 27.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0266",
+    "prb_pct": 68.2,
+    "sinr_db": 43.2,
+    "bler_pct": 9.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0267",
+    "prb_pct": 50.8,
+    "sinr_db": 82.1,
+    "bler_pct": 28.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0268",
+    "prb_pct": 28.9,
+    "sinr_db": 59.9,
+    "bler_pct": 10.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0269",
+    "prb_pct": 49.0,
+    "sinr_db": 14.9,
+    "bler_pct": 53.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0270",
+    "prb_pct": 32.6,
+    "sinr_db": 56.5,
+    "bler_pct": 5.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0271",
+    "prb_pct": 45.5,
+    "sinr_db": 32.2,
+    "bler_pct": 18.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0272",
+    "prb_pct": 60.8,
+    "sinr_db": 58.5,
+    "bler_pct": 2.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0273",
+    "prb_pct": 77.6,
+    "sinr_db": 4.4,
+    "bler_pct": 74.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0274",
+    "prb_pct": 61.4,
+    "sinr_db": 81.7,
+    "bler_pct": 3.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0275",
+    "prb_pct": 66.4,
+    "sinr_db": 82.1,
+    "bler_pct": 98.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0276",
+    "prb_pct": 44.6,
+    "sinr_db": 6.6,
+    "bler_pct": 5.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0277",
+    "prb_pct": 59.0,
+    "sinr_db": 87.0,
+    "bler_pct": 87.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0278",
+    "prb_pct": 40.2,
+    "sinr_db": 54.0,
+    "bler_pct": 4.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0279",
+    "prb_pct": 72.2,
+    "sinr_db": 41.0,
+    "bler_pct": 65.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0280",
+    "prb_pct": 17.3,
+    "sinr_db": 48.5,
+    "bler_pct": 9.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0281",
+    "prb_pct": 33.9,
+    "sinr_db": 69.3,
+    "bler_pct": 65.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0282",
+    "prb_pct": 73.1,
+    "sinr_db": 85.7,
+    "bler_pct": 8.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0283",
+    "prb_pct": 38.0,
+    "sinr_db": 31.7,
+    "bler_pct": 71.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0284",
+    "prb_pct": 65.8,
+    "sinr_db": 87.6,
+    "bler_pct": 0.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0285",
+    "prb_pct": 6.8,
+    "sinr_db": 63.1,
+    "bler_pct": 92.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0286",
+    "prb_pct": 84.8,
+    "sinr_db": 75.4,
+    "bler_pct": 4.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0287",
+    "prb_pct": 9.8,
+    "sinr_db": 63.4,
+    "bler_pct": 87.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0288",
+    "prb_pct": 40.5,
+    "sinr_db": 70.3,
+    "bler_pct": 9.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0289",
+    "prb_pct": 4.6,
+    "sinr_db": 79.6,
+    "bler_pct": 29.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0290",
+    "prb_pct": 35.0,
+    "sinr_db": 17.1,
+    "bler_pct": 5.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0291",
+    "prb_pct": 56.6,
+    "sinr_db": 79.3,
+    "bler_pct": 17.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0292",
+    "prb_pct": 11.3,
+    "sinr_db": 87.5,
+    "bler_pct": 6.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0293",
+    "prb_pct": 24.1,
+    "sinr_db": 91.3,
+    "bler_pct": 14.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0294",
+    "prb_pct": 41.9,
+    "sinr_db": 27.6,
+    "bler_pct": 2.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0295",
+    "prb_pct": 0.9,
+    "sinr_db": 80.5,
+    "bler_pct": 90.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0296",
+    "prb_pct": 59.2,
+    "sinr_db": 18.3,
+    "bler_pct": 4.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0297",
+    "prb_pct": 34.6,
+    "sinr_db": 58.8,
+    "bler_pct": 63.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0298",
+    "prb_pct": 38.9,
+    "sinr_db": 27.3,
+    "bler_pct": 8.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0299",
+    "prb_pct": 19.9,
+    "sinr_db": 38.5,
+    "bler_pct": 48.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0300",
+    "prb_pct": 24.0,
+    "sinr_db": 58.5,
+    "bler_pct": 5.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0301",
+    "prb_pct": 99.3,
+    "sinr_db": 29.5,
+    "bler_pct": 97.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0302",
+    "prb_pct": 57.7,
+    "sinr_db": 29.6,
+    "bler_pct": 5.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0303",
+    "prb_pct": 68.6,
+    "sinr_db": 74.5,
+    "bler_pct": 4.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0304",
+    "prb_pct": 53.5,
+    "sinr_db": 51.2,
+    "bler_pct": 9.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0305",
+    "prb_pct": 28.6,
+    "sinr_db": 79.9,
+    "bler_pct": 60.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0306",
+    "prb_pct": 33.2,
+    "sinr_db": 64.8,
+    "bler_pct": 6.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0307",
+    "prb_pct": 67.8,
+    "sinr_db": 72.1,
+    "bler_pct": 65.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0308",
+    "prb_pct": 72.1,
+    "sinr_db": 63.9,
+    "bler_pct": 9.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0309",
+    "prb_pct": 64.6,
+    "sinr_db": 30.9,
+    "bler_pct": 44.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0310",
+    "prb_pct": 51.4,
+    "sinr_db": 74.0,
+    "bler_pct": 0.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0311",
+    "prb_pct": 29.5,
+    "sinr_db": 74.7,
+    "bler_pct": 17.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0312",
+    "prb_pct": 15.6,
+    "sinr_db": 55.3,
+    "bler_pct": 9.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0313",
+    "prb_pct": 53.1,
+    "sinr_db": 91.3,
+    "bler_pct": 83.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0314",
+    "prb_pct": 25.6,
+    "sinr_db": 83.0,
+    "bler_pct": 4.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0315",
+    "prb_pct": 80.6,
+    "sinr_db": 74.7,
+    "bler_pct": 33.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0316",
+    "prb_pct": 14.2,
+    "sinr_db": 96.4,
+    "bler_pct": 1.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0317",
+    "prb_pct": 96.7,
+    "sinr_db": 86.0,
+    "bler_pct": 72.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0318",
+    "prb_pct": 83.4,
+    "sinr_db": 96.8,
+    "bler_pct": 8.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0319",
+    "prb_pct": 36.6,
+    "sinr_db": 79.1,
+    "bler_pct": 1.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0320",
+    "prb_pct": 47.9,
+    "sinr_db": 47.1,
+    "bler_pct": 6.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0321",
+    "prb_pct": 67.2,
+    "sinr_db": 58.5,
+    "bler_pct": 82.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0322",
+    "prb_pct": 80.2,
+    "sinr_db": 13.5,
+    "bler_pct": 2.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0323",
+    "prb_pct": 2.5,
+    "sinr_db": 88.4,
+    "bler_pct": 56.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0324",
+    "prb_pct": 78.2,
+    "sinr_db": 24.5,
+    "bler_pct": 0.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0325",
+    "prb_pct": 82.4,
+    "sinr_db": 90.9,
+    "bler_pct": 30.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0326",
+    "prb_pct": 37.7,
+    "sinr_db": 16.6,
+    "bler_pct": 9.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0327",
+    "prb_pct": 30.4,
+    "sinr_db": 49.3,
+    "bler_pct": 9.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0328",
+    "prb_pct": 76.0,
+    "sinr_db": 16.2,
+    "bler_pct": 4.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0329",
+    "prb_pct": 67.0,
+    "sinr_db": 74.3,
+    "bler_pct": 94.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0330",
+    "prb_pct": 38.5,
+    "sinr_db": 75.0,
+    "bler_pct": 1.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0331",
+    "prb_pct": 41.5,
+    "sinr_db": 9.9,
+    "bler_pct": 48.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0332",
+    "prb_pct": 37.6,
+    "sinr_db": 95.3,
+    "bler_pct": 0.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0333",
+    "prb_pct": 37.1,
+    "sinr_db": 44.3,
+    "bler_pct": 95.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0334",
+    "prb_pct": 73.4,
+    "sinr_db": 12.6,
+    "bler_pct": 6.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0335",
+    "prb_pct": 54.4,
+    "sinr_db": 97.8,
+    "bler_pct": 35.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0336",
+    "prb_pct": 36.9,
+    "sinr_db": 21.4,
+    "bler_pct": 1.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0337",
+    "prb_pct": 84.8,
+    "sinr_db": 45.5,
+    "bler_pct": 66.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0338",
+    "prb_pct": 56.3,
+    "sinr_db": 60.9,
+    "bler_pct": 0.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0339",
+    "prb_pct": 78.7,
+    "sinr_db": 24.4,
+    "bler_pct": 12.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0340",
+    "prb_pct": 50.2,
+    "sinr_db": 9.7,
+    "bler_pct": 7.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0341",
+    "prb_pct": 20.7,
+    "sinr_db": 21.6,
+    "bler_pct": 87.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0342",
+    "prb_pct": 31.3,
+    "sinr_db": 17.3,
+    "bler_pct": 9.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0343",
+    "prb_pct": 0.3,
+    "sinr_db": 85.8,
+    "bler_pct": 14.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0344",
+    "prb_pct": 15.4,
+    "sinr_db": 27.3,
+    "bler_pct": 1.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0345",
+    "prb_pct": 66.1,
+    "sinr_db": 2.6,
+    "bler_pct": 1.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0346",
+    "prb_pct": 68.2,
+    "sinr_db": 26.1,
+    "bler_pct": 3.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0347",
+    "prb_pct": 17.4,
+    "sinr_db": 5.2,
+    "bler_pct": 74.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0348",
+    "prb_pct": 47.1,
+    "sinr_db": 75.3,
+    "bler_pct": 4.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0349",
+    "prb_pct": 77.8,
+    "sinr_db": 51.3,
+    "bler_pct": 10.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0350",
+    "prb_pct": 45.3,
+    "sinr_db": 94.7,
+    "bler_pct": 0.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0351",
+    "prb_pct": 78.3,
+    "sinr_db": 86.7,
+    "bler_pct": 52.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0352",
+    "prb_pct": 41.6,
+    "sinr_db": 96.5,
+    "bler_pct": 0.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0353",
+    "prb_pct": 47.9,
+    "sinr_db": 40.2,
+    "bler_pct": 68.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0354",
+    "prb_pct": 44.2,
+    "sinr_db": 91.2,
+    "bler_pct": 0.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0355",
+    "prb_pct": 8.1,
+    "sinr_db": 60.8,
+    "bler_pct": 6.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0356",
+    "prb_pct": 27.0,
+    "sinr_db": 64.4,
+    "bler_pct": 5.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0357",
+    "prb_pct": 32.5,
+    "sinr_db": 99.5,
+    "bler_pct": 53.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0358",
+    "prb_pct": 41.3,
+    "sinr_db": 61.7,
+    "bler_pct": 1.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0359",
+    "prb_pct": 70.2,
+    "sinr_db": 85.3,
+    "bler_pct": 65.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0360",
+    "prb_pct": 66.5,
+    "sinr_db": 72.9,
+    "bler_pct": 2.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0361",
+    "prb_pct": 45.2,
+    "sinr_db": 22.8,
+    "bler_pct": 33.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0362",
+    "prb_pct": 41.3,
+    "sinr_db": 43.4,
+    "bler_pct": 1.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0363",
+    "prb_pct": 42.7,
+    "sinr_db": 66.5,
+    "bler_pct": 37.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0364",
+    "prb_pct": 17.2,
+    "sinr_db": 92.5,
+    "bler_pct": 0.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0365",
+    "prb_pct": 83.2,
+    "sinr_db": 9.3,
+    "bler_pct": 9.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0366",
+    "prb_pct": 64.1,
+    "sinr_db": 81.7,
+    "bler_pct": 5.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0367",
+    "prb_pct": 58.6,
+    "sinr_db": 56.2,
+    "bler_pct": 33.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0368",
+    "prb_pct": 14.8,
+    "sinr_db": 37.3,
+    "bler_pct": 6.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0369",
+    "prb_pct": 75.0,
+    "sinr_db": 86.8,
+    "bler_pct": 72.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0370",
+    "prb_pct": 82.5,
+    "sinr_db": 61.2,
+    "bler_pct": 3.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0371",
+    "prb_pct": 57.8,
+    "sinr_db": 21.3,
+    "bler_pct": 65.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0372",
+    "prb_pct": 22.9,
+    "sinr_db": 13.5,
+    "bler_pct": 8.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0373",
+    "prb_pct": 36.8,
+    "sinr_db": 76.3,
+    "bler_pct": 57.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0374",
+    "prb_pct": 69.6,
+    "sinr_db": 85.0,
+    "bler_pct": 9.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0375",
+    "prb_pct": 81.8,
+    "sinr_db": 61.4,
+    "bler_pct": 64.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0376",
+    "prb_pct": 7.1,
+    "sinr_db": 93.1,
+    "bler_pct": 8.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0377",
+    "prb_pct": 26.7,
+    "sinr_db": 18.0,
+    "bler_pct": 70.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0378",
+    "prb_pct": 29.7,
+    "sinr_db": 36.0,
+    "bler_pct": 0.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0379",
+    "prb_pct": 87.0,
+    "sinr_db": 56.6,
+    "bler_pct": 40.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0380",
+    "prb_pct": 16.3,
+    "sinr_db": 64.4,
+    "bler_pct": 0.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0381",
+    "prb_pct": 74.6,
+    "sinr_db": 21.5,
+    "bler_pct": 42.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0382",
+    "prb_pct": 32.3,
+    "sinr_db": 38.9,
+    "bler_pct": 7.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0383",
+    "prb_pct": 77.7,
+    "sinr_db": 56.8,
+    "bler_pct": 8.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0384",
+    "prb_pct": 9.2,
+    "sinr_db": 18.3,
+    "bler_pct": 6.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0385",
+    "prb_pct": 67.4,
+    "sinr_db": 27.2,
+    "bler_pct": 66.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0386",
+    "prb_pct": 43.9,
+    "sinr_db": 45.9,
+    "bler_pct": 2.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0387",
+    "prb_pct": 75.5,
+    "sinr_db": 11.4,
+    "bler_pct": 43.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0388",
+    "prb_pct": 27.7,
+    "sinr_db": 68.8,
+    "bler_pct": 4.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0389",
+    "prb_pct": 66.7,
+    "sinr_db": 4.5,
+    "bler_pct": 39.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0390",
+    "prb_pct": 52.9,
+    "sinr_db": 3.7,
+    "bler_pct": 3.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0391",
+    "prb_pct": 21.1,
+    "sinr_db": 13.7,
+    "bler_pct": 25.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0392",
+    "prb_pct": 31.2,
+    "sinr_db": 3.7,
+    "bler_pct": 7.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0393",
+    "prb_pct": 17.6,
+    "sinr_db": 38.0,
+    "bler_pct": 70.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0394",
+    "prb_pct": 45.0,
+    "sinr_db": 83.8,
+    "bler_pct": 8.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0395",
+    "prb_pct": 7.2,
+    "sinr_db": 86.2,
+    "bler_pct": 4.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0396",
+    "prb_pct": 6.5,
+    "sinr_db": 92.4,
+    "bler_pct": 8.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0397",
+    "prb_pct": 57.6,
+    "sinr_db": 57.3,
+    "bler_pct": 70.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0398",
+    "prb_pct": 38.4,
+    "sinr_db": 14.2,
+    "bler_pct": 0.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0399",
+    "prb_pct": 32.5,
+    "sinr_db": 80.1,
+    "bler_pct": 61.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0400",
+    "prb_pct": 71.6,
+    "sinr_db": 92.2,
+    "bler_pct": 0.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0401",
+    "prb_pct": 84.4,
+    "sinr_db": 24.3,
+    "bler_pct": 58.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0402",
+    "prb_pct": 46.9,
+    "sinr_db": 41.4,
+    "bler_pct": 3.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0403",
+    "prb_pct": 34.0,
+    "sinr_db": 33.3,
+    "bler_pct": 16.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0404",
+    "prb_pct": 45.8,
+    "sinr_db": 14.1,
+    "bler_pct": 5.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0405",
+    "prb_pct": 90.6,
+    "sinr_db": 34.9,
+    "bler_pct": 72.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0406",
+    "prb_pct": 70.5,
+    "sinr_db": 82.1,
+    "bler_pct": 2.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0407",
+    "prb_pct": 14.6,
+    "sinr_db": 19.7,
+    "bler_pct": 60.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0408",
+    "prb_pct": 65.8,
+    "sinr_db": 66.6,
+    "bler_pct": 1.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0409",
+    "prb_pct": 77.3,
+    "sinr_db": 49.4,
+    "bler_pct": 75.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0410",
+    "prb_pct": 65.8,
+    "sinr_db": 46.5,
+    "bler_pct": 9.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0411",
+    "prb_pct": 56.4,
+    "sinr_db": 63.5,
+    "bler_pct": 62.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0412",
+    "prb_pct": 74.1,
+    "sinr_db": 63.8,
+    "bler_pct": 1.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0413",
+    "prb_pct": 6.8,
+    "sinr_db": 44.2,
+    "bler_pct": 30.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0414",
+    "prb_pct": 27.0,
+    "sinr_db": 8.4,
+    "bler_pct": 5.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0415",
+    "prb_pct": 31.0,
+    "sinr_db": 45.2,
+    "bler_pct": 5.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0416",
+    "prb_pct": 71.5,
+    "sinr_db": 10.4,
+    "bler_pct": 8.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0417",
+    "prb_pct": 85.5,
+    "sinr_db": 61.5,
+    "bler_pct": 50.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0418",
+    "prb_pct": 42.0,
+    "sinr_db": 56.8,
+    "bler_pct": 7.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0419",
+    "prb_pct": 89.6,
+    "sinr_db": 45.0,
+    "bler_pct": 81.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0420",
+    "prb_pct": 57.1,
+    "sinr_db": 34.2,
+    "bler_pct": 4.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0421",
+    "prb_pct": 15.1,
+    "sinr_db": 6.2,
+    "bler_pct": 10.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0422",
+    "prb_pct": 76.9,
+    "sinr_db": 36.3,
+    "bler_pct": 7.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0423",
+    "prb_pct": 50.5,
+    "sinr_db": 17.3,
+    "bler_pct": 24.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0424",
+    "prb_pct": 40.0,
+    "sinr_db": 45.6,
+    "bler_pct": 5.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0425",
+    "prb_pct": 15.9,
+    "sinr_db": 37.3,
+    "bler_pct": 28.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0426",
+    "prb_pct": 37.7,
+    "sinr_db": 35.8,
+    "bler_pct": 6.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0427",
+    "prb_pct": 78.9,
+    "sinr_db": 64.7,
+    "bler_pct": 6.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0428",
+    "prb_pct": 12.6,
+    "sinr_db": 68.8,
+    "bler_pct": 2.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0429",
+    "prb_pct": 72.4,
+    "sinr_db": 65.7,
+    "bler_pct": 90.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0430",
+    "prb_pct": 74.9,
+    "sinr_db": 35.3,
+    "bler_pct": 5.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0431",
+    "prb_pct": 14.1,
+    "sinr_db": 35.0,
+    "bler_pct": 96.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0432",
+    "prb_pct": 60.9,
+    "sinr_db": 41.0,
+    "bler_pct": 6.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0433",
+    "prb_pct": 93.8,
+    "sinr_db": 31.0,
+    "bler_pct": 37.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0434",
+    "prb_pct": 68.3,
+    "sinr_db": 81.9,
+    "bler_pct": 6.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0435",
+    "prb_pct": 82.9,
+    "sinr_db": 73.9,
+    "bler_pct": 68.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0436",
+    "prb_pct": 47.1,
+    "sinr_db": 65.7,
+    "bler_pct": 4.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0437",
+    "prb_pct": 36.2,
+    "sinr_db": 36.3,
+    "bler_pct": 18.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0438",
+    "prb_pct": 22.1,
+    "sinr_db": 94.9,
+    "bler_pct": 4.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0439",
+    "prb_pct": 22.7,
+    "sinr_db": 13.8,
+    "bler_pct": 7.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0440",
+    "prb_pct": 72.6,
+    "sinr_db": 12.8,
+    "bler_pct": 7.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0441",
+    "prb_pct": 83.5,
+    "sinr_db": 88.4,
+    "bler_pct": 3.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0442",
+    "prb_pct": 31.9,
+    "sinr_db": 77.3,
+    "bler_pct": 1.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0443",
+    "prb_pct": 37.7,
+    "sinr_db": 16.2,
+    "bler_pct": 83.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0444",
+    "prb_pct": 66.7,
+    "sinr_db": 81.5,
+    "bler_pct": 1.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0445",
+    "prb_pct": 43.8,
+    "sinr_db": 41.1,
+    "bler_pct": 67.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0446",
+    "prb_pct": 24.0,
+    "sinr_db": 46.1,
+    "bler_pct": 2.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0447",
+    "prb_pct": 74.9,
+    "sinr_db": 44.9,
+    "bler_pct": 53.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0448",
+    "prb_pct": 29.8,
+    "sinr_db": 81.4,
+    "bler_pct": 4.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0449",
+    "prb_pct": 83.5,
+    "sinr_db": 36.8,
+    "bler_pct": 94.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0450",
+    "prb_pct": 83.8,
+    "sinr_db": 47.8,
+    "bler_pct": 2.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0451",
+    "prb_pct": 38.2,
+    "sinr_db": 52.7,
+    "bler_pct": 96.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0452",
+    "prb_pct": 70.4,
+    "sinr_db": 80.7,
+    "bler_pct": 1.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0453",
+    "prb_pct": 25.0,
+    "sinr_db": 64.1,
+    "bler_pct": 87.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0454",
+    "prb_pct": 49.4,
+    "sinr_db": 13.0,
+    "bler_pct": 8.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0455",
+    "prb_pct": 85.1,
+    "sinr_db": 28.5,
+    "bler_pct": 76.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0456",
+    "prb_pct": 26.8,
+    "sinr_db": 90.8,
+    "bler_pct": 1.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0457",
+    "prb_pct": 43.7,
+    "sinr_db": 94.6,
+    "bler_pct": 22.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0458",
+    "prb_pct": 41.1,
+    "sinr_db": 36.9,
+    "bler_pct": 0.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0459",
+    "prb_pct": 5.3,
+    "sinr_db": 50.2,
+    "bler_pct": 23.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0460",
+    "prb_pct": 84.6,
+    "sinr_db": 39.4,
+    "bler_pct": 0.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0461",
+    "prb_pct": 93.1,
+    "sinr_db": 83.9,
+    "bler_pct": 65.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0462",
+    "prb_pct": 68.3,
+    "sinr_db": 16.3,
+    "bler_pct": 2.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0463",
+    "prb_pct": 83.0,
+    "sinr_db": 69.6,
+    "bler_pct": 13.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0464",
+    "prb_pct": 61.4,
+    "sinr_db": 46.5,
+    "bler_pct": 0.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0465",
+    "prb_pct": 7.9,
+    "sinr_db": 25.6,
+    "bler_pct": 83.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0466",
+    "prb_pct": 48.9,
+    "sinr_db": 73.5,
+    "bler_pct": 5.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0467",
+    "prb_pct": 11.1,
+    "sinr_db": 28.8,
+    "bler_pct": 30.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0468",
+    "prb_pct": 8.8,
+    "sinr_db": 43.7,
+    "bler_pct": 7.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0469",
+    "prb_pct": 45.7,
+    "sinr_db": 11.1,
+    "bler_pct": 90.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0470",
+    "prb_pct": 52.7,
+    "sinr_db": 4.6,
+    "bler_pct": 5.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0471",
+    "prb_pct": 24.2,
+    "sinr_db": 14.4,
+    "bler_pct": 42.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0472",
+    "prb_pct": 54.2,
+    "sinr_db": 26.3,
+    "bler_pct": 4.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0473",
+    "prb_pct": 66.4,
+    "sinr_db": 8.6,
+    "bler_pct": 97.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0474",
+    "prb_pct": 10.4,
+    "sinr_db": 54.0,
+    "bler_pct": 5.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0475",
+    "prb_pct": 98.8,
+    "sinr_db": 55.4,
+    "bler_pct": 39.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0476",
+    "prb_pct": 42.6,
+    "sinr_db": 64.7,
+    "bler_pct": 9.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0477",
+    "prb_pct": 25.4,
+    "sinr_db": 1.6,
+    "bler_pct": 78.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0478",
+    "prb_pct": 32.6,
+    "sinr_db": 74.1,
+    "bler_pct": 6.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0479",
+    "prb_pct": 77.2,
+    "sinr_db": 73.5,
+    "bler_pct": 33.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0480",
+    "prb_pct": 8.5,
+    "sinr_db": 56.0,
+    "bler_pct": 8.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0481",
+    "prb_pct": 17.5,
+    "sinr_db": 77.9,
+    "bler_pct": 46.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0482",
+    "prb_pct": 60.6,
+    "sinr_db": 64.3,
+    "bler_pct": 8.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0483",
+    "prb_pct": 6.3,
+    "sinr_db": 77.6,
+    "bler_pct": 45.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0484",
+    "prb_pct": 28.5,
+    "sinr_db": 7.2,
+    "bler_pct": 2.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0485",
+    "prb_pct": 4.2,
+    "sinr_db": 93.3,
+    "bler_pct": 51.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0486",
+    "prb_pct": 84.1,
+    "sinr_db": 55.7,
+    "bler_pct": 2.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0487",
+    "prb_pct": 75.3,
+    "sinr_db": 19.1,
+    "bler_pct": 35.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0488",
+    "prb_pct": 67.5,
+    "sinr_db": 87.0,
+    "bler_pct": 3.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0489",
+    "prb_pct": 12.4,
+    "sinr_db": 36.8,
+    "bler_pct": 88.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0490",
+    "prb_pct": 64.5,
+    "sinr_db": 89.8,
+    "bler_pct": 3.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0491",
+    "prb_pct": 97.4,
+    "sinr_db": 49.6,
+    "bler_pct": 49.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0492",
+    "prb_pct": 78.9,
+    "sinr_db": 53.4,
+    "bler_pct": 8.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0493",
+    "prb_pct": 72.7,
+    "sinr_db": 7.9,
+    "bler_pct": 60.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0494",
+    "prb_pct": 70.8,
+    "sinr_db": 55.9,
+    "bler_pct": 3.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0495",
+    "prb_pct": 8.0,
+    "sinr_db": 66.1,
+    "bler_pct": 30.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0496",
+    "prb_pct": 53.2,
+    "sinr_db": 44.3,
+    "bler_pct": 6.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0497",
+    "prb_pct": 35.2,
+    "sinr_db": 4.2,
+    "bler_pct": 87.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0498",
+    "prb_pct": 33.2,
+    "sinr_db": 99.8,
+    "bler_pct": 2.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0499",
+    "prb_pct": 98.0,
+    "sinr_db": 94.8,
+    "bler_pct": 7.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0500",
+    "prb_pct": 56.0,
+    "sinr_db": 38.2,
+    "bler_pct": 8.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0501",
+    "prb_pct": 67.9,
+    "sinr_db": 95.3,
+    "bler_pct": 14.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0502",
+    "prb_pct": 53.6,
+    "sinr_db": 78.8,
+    "bler_pct": 0.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0503",
+    "prb_pct": 6.7,
+    "sinr_db": 77.9,
+    "bler_pct": 36.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0504",
+    "prb_pct": 35.6,
+    "sinr_db": 58.0,
+    "bler_pct": 6.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0505",
+    "prb_pct": 67.9,
+    "sinr_db": 94.9,
+    "bler_pct": 37.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0506",
+    "prb_pct": 66.0,
+    "sinr_db": 58.7,
+    "bler_pct": 5.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0507",
+    "prb_pct": 39.8,
+    "sinr_db": 65.0,
+    "bler_pct": 25.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0508",
+    "prb_pct": 14.1,
+    "sinr_db": 74.4,
+    "bler_pct": 5.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0509",
+    "prb_pct": 38.7,
+    "sinr_db": 56.2,
+    "bler_pct": 26.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0510",
+    "prb_pct": 25.8,
+    "sinr_db": 46.3,
+    "bler_pct": 10.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0511",
+    "prb_pct": 28.6,
+    "sinr_db": 91.6,
+    "bler_pct": 49.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0512",
+    "prb_pct": 14.8,
+    "sinr_db": 85.7,
+    "bler_pct": 4.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0513",
+    "prb_pct": 89.9,
+    "sinr_db": 44.5,
+    "bler_pct": 8.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0514",
+    "prb_pct": 59.6,
+    "sinr_db": 85.0,
+    "bler_pct": 3.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0515",
+    "prb_pct": 34.7,
+    "sinr_db": 6.5,
+    "bler_pct": 54.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0516",
+    "prb_pct": 76.3,
+    "sinr_db": 85.6,
+    "bler_pct": 7.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0517",
+    "prb_pct": 92.7,
+    "sinr_db": 63.8,
+    "bler_pct": 79.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0518",
+    "prb_pct": 45.7,
+    "sinr_db": 14.8,
+    "bler_pct": 2.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0519",
+    "prb_pct": 13.9,
+    "sinr_db": 79.0,
+    "bler_pct": 2.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0520",
+    "prb_pct": 49.3,
+    "sinr_db": 38.8,
+    "bler_pct": 8.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0521",
+    "prb_pct": 55.2,
+    "sinr_db": 61.2,
+    "bler_pct": 8.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0522",
+    "prb_pct": 29.7,
+    "sinr_db": 100.0,
+    "bler_pct": 7.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0523",
+    "prb_pct": 52.6,
+    "sinr_db": 76.9,
+    "bler_pct": 82.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0524",
+    "prb_pct": 10.9,
+    "sinr_db": 97.3,
+    "bler_pct": 6.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0525",
+    "prb_pct": 45.0,
+    "sinr_db": 68.0,
+    "bler_pct": 34.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0526",
+    "prb_pct": 75.2,
+    "sinr_db": 78.7,
+    "bler_pct": 6.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0527",
+    "prb_pct": 18.2,
+    "sinr_db": 96.6,
+    "bler_pct": 43.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0528",
+    "prb_pct": 77.9,
+    "sinr_db": 8.4,
+    "bler_pct": 1.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0529",
+    "prb_pct": 15.3,
+    "sinr_db": 16.5,
+    "bler_pct": 32.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0530",
+    "prb_pct": 61.7,
+    "sinr_db": 36.6,
+    "bler_pct": 9.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0531",
+    "prb_pct": 89.5,
+    "sinr_db": 84.6,
+    "bler_pct": 25.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0532",
+    "prb_pct": 55.8,
+    "sinr_db": 56.4,
+    "bler_pct": 1.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0533",
+    "prb_pct": 30.3,
+    "sinr_db": 53.3,
+    "bler_pct": 50.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0534",
+    "prb_pct": 18.5,
+    "sinr_db": 94.3,
+    "bler_pct": 1.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0535",
+    "prb_pct": 65.9,
+    "sinr_db": 72.1,
+    "bler_pct": 60.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0536",
+    "prb_pct": 72.4,
+    "sinr_db": 57.7,
+    "bler_pct": 8.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0537",
+    "prb_pct": 2.8,
+    "sinr_db": 4.5,
+    "bler_pct": 64.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0538",
+    "prb_pct": 51.1,
+    "sinr_db": 66.2,
+    "bler_pct": 7.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0539",
+    "prb_pct": 41.7,
+    "sinr_db": 63.9,
+    "bler_pct": 49.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0540",
+    "prb_pct": 55.2,
+    "sinr_db": 31.1,
+    "bler_pct": 9.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0541",
+    "prb_pct": 48.3,
+    "sinr_db": 80.5,
+    "bler_pct": 68.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0542",
+    "prb_pct": 28.8,
+    "sinr_db": 10.1,
+    "bler_pct": 0.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0543",
+    "prb_pct": 44.0,
+    "sinr_db": 48.4,
+    "bler_pct": 20.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0544",
+    "prb_pct": 53.5,
+    "sinr_db": 33.3,
+    "bler_pct": 7.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0545",
+    "prb_pct": 73.4,
+    "sinr_db": 86.1,
+    "bler_pct": 97.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0546",
+    "prb_pct": 15.5,
+    "sinr_db": 38.9,
+    "bler_pct": 5.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0547",
+    "prb_pct": 31.9,
+    "sinr_db": 46.6,
+    "bler_pct": 26.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0548",
+    "prb_pct": 24.8,
+    "sinr_db": 12.4,
+    "bler_pct": 2.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0549",
+    "prb_pct": 38.4,
+    "sinr_db": 61.5,
+    "bler_pct": 24.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0550",
+    "prb_pct": 74.2,
+    "sinr_db": 18.5,
+    "bler_pct": 3.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0551",
+    "prb_pct": 57.8,
+    "sinr_db": 31.3,
+    "bler_pct": 76.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0552",
+    "prb_pct": 44.9,
+    "sinr_db": 52.9,
+    "bler_pct": 5.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0553",
+    "prb_pct": 30.9,
+    "sinr_db": 2.3,
+    "bler_pct": 94.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0554",
+    "prb_pct": 45.4,
+    "sinr_db": 96.8,
+    "bler_pct": 2.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0555",
+    "prb_pct": 35.3,
+    "sinr_db": 5.1,
+    "bler_pct": 49.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0556",
+    "prb_pct": 75.6,
+    "sinr_db": 66.5,
+    "bler_pct": 4.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0557",
+    "prb_pct": 53.7,
+    "sinr_db": 84.7,
+    "bler_pct": 43.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0558",
+    "prb_pct": 75.6,
+    "sinr_db": 73.6,
+    "bler_pct": 7.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0559",
+    "prb_pct": 36.6,
+    "sinr_db": 40.1,
+    "bler_pct": 57.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0560",
+    "prb_pct": 20.6,
+    "sinr_db": 56.7,
+    "bler_pct": 0.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0561",
+    "prb_pct": 50.4,
+    "sinr_db": 76.4,
+    "bler_pct": 28.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0562",
+    "prb_pct": 84.1,
+    "sinr_db": 69.0,
+    "bler_pct": 1.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0563",
+    "prb_pct": 97.5,
+    "sinr_db": 39.4,
+    "bler_pct": 79.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0564",
+    "prb_pct": 32.1,
+    "sinr_db": 94.1,
+    "bler_pct": 7.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0565",
+    "prb_pct": 19.9,
+    "sinr_db": 50.9,
+    "bler_pct": 50.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0566",
+    "prb_pct": 8.6,
+    "sinr_db": 16.3,
+    "bler_pct": 3.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0567",
+    "prb_pct": 47.4,
+    "sinr_db": 45.7,
+    "bler_pct": 60.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0568",
+    "prb_pct": 46.2,
+    "sinr_db": 34.8,
+    "bler_pct": 6.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0569",
+    "prb_pct": 16.3,
+    "sinr_db": 99.1,
+    "bler_pct": 73.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0570",
+    "prb_pct": 28.9,
+    "sinr_db": 35.6,
+    "bler_pct": 8.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0571",
+    "prb_pct": 53.2,
+    "sinr_db": 70.9,
+    "bler_pct": 30.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0572",
+    "prb_pct": 70.3,
+    "sinr_db": 38.7,
+    "bler_pct": 6.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0573",
+    "prb_pct": 98.0,
+    "sinr_db": 58.4,
+    "bler_pct": 79.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0574",
+    "prb_pct": 63.0,
+    "sinr_db": 69.7,
+    "bler_pct": 0.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0575",
+    "prb_pct": 47.5,
+    "sinr_db": 96.7,
+    "bler_pct": 78.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0576",
+    "prb_pct": 67.1,
+    "sinr_db": 59.0,
+    "bler_pct": 7.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0577",
+    "prb_pct": 58.4,
+    "sinr_db": 17.1,
+    "bler_pct": 62.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0578",
+    "prb_pct": 54.6,
+    "sinr_db": 84.6,
+    "bler_pct": 1.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0579",
+    "prb_pct": 68.1,
+    "sinr_db": 3.2,
+    "bler_pct": 94.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0580",
+    "prb_pct": 13.8,
+    "sinr_db": 4.8,
+    "bler_pct": 3.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0581",
+    "prb_pct": 15.1,
+    "sinr_db": 69.1,
+    "bler_pct": 41.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0582",
+    "prb_pct": 67.0,
+    "sinr_db": 92.3,
+    "bler_pct": 8.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0583",
+    "prb_pct": 73.6,
+    "sinr_db": 6.2,
+    "bler_pct": 13.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0584",
+    "prb_pct": 21.6,
+    "sinr_db": 34.5,
+    "bler_pct": 6.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0585",
+    "prb_pct": 52.5,
+    "sinr_db": 31.4,
+    "bler_pct": 17.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0586",
+    "prb_pct": 78.0,
+    "sinr_db": 36.2,
+    "bler_pct": 3.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0587",
+    "prb_pct": 77.2,
+    "sinr_db": 72.1,
+    "bler_pct": 64.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0588",
+    "prb_pct": 60.5,
+    "sinr_db": 62.2,
+    "bler_pct": 1.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0589",
+    "prb_pct": 24.7,
+    "sinr_db": 55.8,
+    "bler_pct": 22.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0590",
+    "prb_pct": 82.8,
+    "sinr_db": 31.9,
+    "bler_pct": 2.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0591",
+    "prb_pct": 20.7,
+    "sinr_db": 70.5,
+    "bler_pct": 31.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0592",
+    "prb_pct": 32.9,
+    "sinr_db": 93.6,
+    "bler_pct": 8.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0593",
+    "prb_pct": 27.3,
+    "sinr_db": 12.2,
+    "bler_pct": 67.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0594",
+    "prb_pct": 35.4,
+    "sinr_db": 98.1,
+    "bler_pct": 8.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0595",
+    "prb_pct": 95.5,
+    "sinr_db": 80.5,
+    "bler_pct": 29.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0596",
+    "prb_pct": 28.0,
+    "sinr_db": 72.3,
+    "bler_pct": 3.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0597",
+    "prb_pct": 44.2,
+    "sinr_db": 25.6,
+    "bler_pct": 47.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0598",
+    "prb_pct": 21.2,
+    "sinr_db": 55.2,
+    "bler_pct": 9.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0599",
+    "prb_pct": 69.6,
+    "sinr_db": 13.7,
+    "bler_pct": 61.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0600",
+    "prb_pct": 51.9,
+    "sinr_db": 26.5,
+    "bler_pct": 6.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0601",
+    "prb_pct": 53.1,
+    "sinr_db": 63.8,
+    "bler_pct": 5.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0602",
+    "prb_pct": 38.1,
+    "sinr_db": 72.6,
+    "bler_pct": 1.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0603",
+    "prb_pct": 77.1,
+    "sinr_db": 0.5,
+    "bler_pct": 55.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0604",
+    "prb_pct": 79.3,
+    "sinr_db": 42.5,
+    "bler_pct": 9.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0605",
+    "prb_pct": 87.8,
+    "sinr_db": 47.7,
+    "bler_pct": 19.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0606",
+    "prb_pct": 82.1,
+    "sinr_db": 34.2,
+    "bler_pct": 6.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0607",
+    "prb_pct": 90.8,
+    "sinr_db": 8.9,
+    "bler_pct": 57.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0608",
+    "prb_pct": 47.8,
+    "sinr_db": 73.1,
+    "bler_pct": 9.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0609",
+    "prb_pct": 91.3,
+    "sinr_db": 17.5,
+    "bler_pct": 88.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0610",
+    "prb_pct": 19.1,
+    "sinr_db": 92.2,
+    "bler_pct": 10.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0611",
+    "prb_pct": 39.7,
+    "sinr_db": 49.5,
+    "bler_pct": 93.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0612",
+    "prb_pct": 82.0,
+    "sinr_db": 92.8,
+    "bler_pct": 8.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0613",
+    "prb_pct": 0.9,
+    "sinr_db": 56.8,
+    "bler_pct": 10.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0614",
+    "prb_pct": 83.6,
+    "sinr_db": 30.6,
+    "bler_pct": 9.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0615",
+    "prb_pct": 54.3,
+    "sinr_db": 49.4,
+    "bler_pct": 93.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0616",
+    "prb_pct": 73.1,
+    "sinr_db": 48.4,
+    "bler_pct": 1.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0617",
+    "prb_pct": 11.3,
+    "sinr_db": 16.2,
+    "bler_pct": 45.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0618",
+    "prb_pct": 25.6,
+    "sinr_db": 21.1,
+    "bler_pct": 7.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0619",
+    "prb_pct": 79.1,
+    "sinr_db": 56.8,
+    "bler_pct": 75.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0620",
+    "prb_pct": 19.0,
+    "sinr_db": 86.0,
+    "bler_pct": 9.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0621",
+    "prb_pct": 82.7,
+    "sinr_db": 51.5,
+    "bler_pct": 8.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0622",
+    "prb_pct": 58.5,
+    "sinr_db": 20.9,
+    "bler_pct": 1.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0623",
+    "prb_pct": 32.4,
+    "sinr_db": 24.8,
+    "bler_pct": 26.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0624",
+    "prb_pct": 23.8,
+    "sinr_db": 76.1,
+    "bler_pct": 9.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0625",
+    "prb_pct": 30.2,
+    "sinr_db": 72.3,
+    "bler_pct": 1.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0626",
+    "prb_pct": 57.3,
+    "sinr_db": 70.2,
+    "bler_pct": 0.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0627",
+    "prb_pct": 11.8,
+    "sinr_db": 30.7,
+    "bler_pct": 40.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0628",
+    "prb_pct": 45.2,
+    "sinr_db": 89.8,
+    "bler_pct": 7.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0629",
+    "prb_pct": 31.1,
+    "sinr_db": 11.7,
+    "bler_pct": 91.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0630",
+    "prb_pct": 28.6,
+    "sinr_db": 62.6,
+    "bler_pct": 2.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0631",
+    "prb_pct": 13.4,
+    "sinr_db": 15.3,
+    "bler_pct": 74.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0632",
+    "prb_pct": 53.5,
+    "sinr_db": 43.3,
+    "bler_pct": 5.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0633",
+    "prb_pct": 47.1,
+    "sinr_db": 53.8,
+    "bler_pct": 66.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0634",
+    "prb_pct": 22.5,
+    "sinr_db": 27.0,
+    "bler_pct": 7.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0635",
+    "prb_pct": 87.3,
+    "sinr_db": 8.2,
+    "bler_pct": 44.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0636",
+    "prb_pct": 61.3,
+    "sinr_db": 10.6,
+    "bler_pct": 5.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0637",
+    "prb_pct": 6.2,
+    "sinr_db": 54.8,
+    "bler_pct": 50.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0638",
+    "prb_pct": 50.8,
+    "sinr_db": 17.5,
+    "bler_pct": 3.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0639",
+    "prb_pct": 52.0,
+    "sinr_db": 11.6,
+    "bler_pct": 20.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0640",
+    "prb_pct": 51.7,
+    "sinr_db": 11.8,
+    "bler_pct": 5.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0641",
+    "prb_pct": 80.9,
+    "sinr_db": 45.3,
+    "bler_pct": 51.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0642",
+    "prb_pct": 41.5,
+    "sinr_db": 8.6,
+    "bler_pct": 4.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0643",
+    "prb_pct": 80.7,
+    "sinr_db": 72.3,
+    "bler_pct": 39.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0644",
+    "prb_pct": 70.3,
+    "sinr_db": 75.3,
+    "bler_pct": 5.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0645",
+    "prb_pct": 4.5,
+    "sinr_db": 34.5,
+    "bler_pct": 6.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0646",
+    "prb_pct": 84.5,
+    "sinr_db": 93.7,
+    "bler_pct": 0.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0647",
+    "prb_pct": 93.4,
+    "sinr_db": 3.2,
+    "bler_pct": 40.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0648",
+    "prb_pct": 66.5,
+    "sinr_db": 77.3,
+    "bler_pct": 9.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0649",
+    "prb_pct": 64.6,
+    "sinr_db": 42.0,
+    "bler_pct": 99.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0650",
+    "prb_pct": 35.6,
+    "sinr_db": 87.4,
+    "bler_pct": 9.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0651",
+    "prb_pct": 37.6,
+    "sinr_db": 68.3,
+    "bler_pct": 66.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0652",
+    "prb_pct": 48.1,
+    "sinr_db": 66.4,
+    "bler_pct": 3.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0653",
+    "prb_pct": 17.8,
+    "sinr_db": 53.7,
+    "bler_pct": 52.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0654",
+    "prb_pct": 63.2,
+    "sinr_db": 24.6,
+    "bler_pct": 0.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0655",
+    "prb_pct": 2.3,
+    "sinr_db": 29.8,
+    "bler_pct": 67.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0656",
+    "prb_pct": 48.6,
+    "sinr_db": 54.6,
+    "bler_pct": 8.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0657",
+    "prb_pct": 24.8,
+    "sinr_db": 34.6,
+    "bler_pct": 27.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0658",
+    "prb_pct": 80.0,
+    "sinr_db": 73.3,
+    "bler_pct": 1.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0659",
+    "prb_pct": 80.9,
+    "sinr_db": 41.9,
+    "bler_pct": 76.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0660",
+    "prb_pct": 75.7,
+    "sinr_db": 4.5,
+    "bler_pct": 2.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0661",
+    "prb_pct": 10.1,
+    "sinr_db": 3.4,
+    "bler_pct": 59.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0662",
+    "prb_pct": 61.3,
+    "sinr_db": 7.7,
+    "bler_pct": 7.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0663",
+    "prb_pct": 40.2,
+    "sinr_db": 23.4,
+    "bler_pct": 21.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0664",
+    "prb_pct": 74.1,
+    "sinr_db": 8.5,
+    "bler_pct": 5.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0665",
+    "prb_pct": 28.9,
+    "sinr_db": 81.6,
+    "bler_pct": 73.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0666",
+    "prb_pct": 30.5,
+    "sinr_db": 61.0,
+    "bler_pct": 6.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0667",
+    "prb_pct": 32.1,
+    "sinr_db": 30.2,
+    "bler_pct": 14.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0668",
+    "prb_pct": 57.8,
+    "sinr_db": 24.4,
+    "bler_pct": 3.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0669",
+    "prb_pct": 6.1,
+    "sinr_db": 94.9,
+    "bler_pct": 88.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0670",
+    "prb_pct": 77.9,
+    "sinr_db": 63.7,
+    "bler_pct": 4.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0671",
+    "prb_pct": 49.6,
+    "sinr_db": 97.2,
+    "bler_pct": 94.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0672",
+    "prb_pct": 58.7,
+    "sinr_db": 79.2,
+    "bler_pct": 3.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0673",
+    "prb_pct": 41.6,
+    "sinr_db": 14.9,
+    "bler_pct": 37.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0674",
+    "prb_pct": 65.4,
+    "sinr_db": 48.9,
+    "bler_pct": 8.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0675",
+    "prb_pct": 30.1,
+    "sinr_db": 70.8,
+    "bler_pct": 80.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0676",
+    "prb_pct": 78.2,
+    "sinr_db": 57.6,
+    "bler_pct": 9.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0677",
+    "prb_pct": 55.7,
+    "sinr_db": 13.4,
+    "bler_pct": 24.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0678",
+    "prb_pct": 21.3,
+    "sinr_db": 65.7,
+    "bler_pct": 9.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0679",
+    "prb_pct": 84.7,
+    "sinr_db": 9.2,
+    "bler_pct": 72.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0680",
+    "prb_pct": 20.2,
+    "sinr_db": 29.0,
+    "bler_pct": 6.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0681",
+    "prb_pct": 60.3,
+    "sinr_db": 87.4,
+    "bler_pct": 18.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0682",
+    "prb_pct": 65.9,
+    "sinr_db": 73.3,
+    "bler_pct": 5.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0683",
+    "prb_pct": 47.9,
+    "sinr_db": 86.9,
+    "bler_pct": 33.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0684",
+    "prb_pct": 81.6,
+    "sinr_db": 4.5,
+    "bler_pct": 9.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0685",
+    "prb_pct": 96.2,
+    "sinr_db": 11.7,
+    "bler_pct": 100.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0686",
+    "prb_pct": 43.3,
+    "sinr_db": 26.5,
+    "bler_pct": 6.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0687",
+    "prb_pct": 20.5,
+    "sinr_db": 91.5,
+    "bler_pct": 55.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0688",
+    "prb_pct": 67.0,
+    "sinr_db": 39.9,
+    "bler_pct": 5.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0689",
+    "prb_pct": 35.9,
+    "sinr_db": 26.2,
+    "bler_pct": 51.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0690",
+    "prb_pct": 44.8,
+    "sinr_db": 12.6,
+    "bler_pct": 9.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0691",
+    "prb_pct": 46.9,
+    "sinr_db": 84.0,
+    "bler_pct": 91.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0692",
+    "prb_pct": 34.7,
+    "sinr_db": 43.2,
+    "bler_pct": 5.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0693",
+    "prb_pct": 22.1,
+    "sinr_db": 14.6,
+    "bler_pct": 26.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0694",
+    "prb_pct": 79.8,
+    "sinr_db": 59.2,
+    "bler_pct": 4.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0695",
+    "prb_pct": 15.2,
+    "sinr_db": 33.0,
+    "bler_pct": 38.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0696",
+    "prb_pct": 71.7,
+    "sinr_db": 51.4,
+    "bler_pct": 6.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0697",
+    "prb_pct": 68.5,
+    "sinr_db": 25.7,
+    "bler_pct": 82.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0698",
+    "prb_pct": 82.3,
+    "sinr_db": 65.2,
+    "bler_pct": 4.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0699",
+    "prb_pct": 16.8,
+    "sinr_db": 79.5,
+    "bler_pct": 16.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0700",
+    "prb_pct": 62.6,
+    "sinr_db": 50.4,
+    "bler_pct": 9.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0701",
+    "prb_pct": 54.2,
+    "sinr_db": 64.2,
+    "bler_pct": 5.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0702",
+    "prb_pct": 7.7,
+    "sinr_db": 85.1,
+    "bler_pct": 9.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0703",
+    "prb_pct": 66.8,
+    "sinr_db": 76.4,
+    "bler_pct": 41.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0704",
+    "prb_pct": 72.4,
+    "sinr_db": 25.4,
+    "bler_pct": 7.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0705",
+    "prb_pct": 0.9,
+    "sinr_db": 50.6,
+    "bler_pct": 37.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0706",
+    "prb_pct": 54.4,
+    "sinr_db": 67.7,
+    "bler_pct": 6.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0707",
+    "prb_pct": 48.3,
+    "sinr_db": 48.8,
+    "bler_pct": 0.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0708",
+    "prb_pct": 49.1,
+    "sinr_db": 4.1,
+    "bler_pct": 5.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0709",
+    "prb_pct": 27.5,
+    "sinr_db": 97.7,
+    "bler_pct": 1.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0710",
+    "prb_pct": 70.1,
+    "sinr_db": 68.4,
+    "bler_pct": 8.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0711",
+    "prb_pct": 91.0,
+    "sinr_db": 10.7,
+    "bler_pct": 9.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0712",
+    "prb_pct": 16.9,
+    "sinr_db": 21.6,
+    "bler_pct": 5.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0713",
+    "prb_pct": 81.5,
+    "sinr_db": 26.7,
+    "bler_pct": 39.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0714",
+    "prb_pct": 34.8,
+    "sinr_db": 42.4,
+    "bler_pct": 5.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0715",
+    "prb_pct": 99.0,
+    "sinr_db": 22.6,
+    "bler_pct": 68.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0716",
+    "prb_pct": 72.8,
+    "sinr_db": 66.4,
+    "bler_pct": 8.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0717",
+    "prb_pct": 76.0,
+    "sinr_db": 9.4,
+    "bler_pct": 37.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0718",
+    "prb_pct": 49.2,
+    "sinr_db": 8.4,
+    "bler_pct": 0.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0719",
+    "prb_pct": 17.1,
+    "sinr_db": 50.0,
+    "bler_pct": 43.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0720",
+    "prb_pct": 67.8,
+    "sinr_db": 57.9,
+    "bler_pct": 8.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0721",
+    "prb_pct": 9.5,
+    "sinr_db": 52.8,
+    "bler_pct": 4.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0722",
+    "prb_pct": 21.9,
+    "sinr_db": 87.2,
+    "bler_pct": 8.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0723",
+    "prb_pct": 47.6,
+    "sinr_db": 4.7,
+    "bler_pct": 7.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0724",
+    "prb_pct": 79.0,
+    "sinr_db": 90.2,
+    "bler_pct": 5.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0725",
+    "prb_pct": 3.3,
+    "sinr_db": 92.9,
+    "bler_pct": 31.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0726",
+    "prb_pct": 81.9,
+    "sinr_db": 59.9,
+    "bler_pct": 7.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0727",
+    "prb_pct": 71.3,
+    "sinr_db": 39.8,
+    "bler_pct": 7.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0728",
+    "prb_pct": 18.0,
+    "sinr_db": 26.3,
+    "bler_pct": 8.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0729",
+    "prb_pct": 38.9,
+    "sinr_db": 89.7,
+    "bler_pct": 33.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0730",
+    "prb_pct": 65.4,
+    "sinr_db": 16.6,
+    "bler_pct": 9.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0731",
+    "prb_pct": 72.4,
+    "sinr_db": 50.1,
+    "bler_pct": 97.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0732",
+    "prb_pct": 9.3,
+    "sinr_db": 45.4,
+    "bler_pct": 8.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0733",
+    "prb_pct": 34.1,
+    "sinr_db": 76.9,
+    "bler_pct": 95.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0734",
+    "prb_pct": 36.7,
+    "sinr_db": 78.0,
+    "bler_pct": 0.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0735",
+    "prb_pct": 27.3,
+    "sinr_db": 99.3,
+    "bler_pct": 49.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0736",
+    "prb_pct": 33.5,
+    "sinr_db": 94.3,
+    "bler_pct": 4.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0737",
+    "prb_pct": 68.0,
+    "sinr_db": 66.1,
+    "bler_pct": 8.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0738",
+    "prb_pct": 54.5,
+    "sinr_db": 80.4,
+    "bler_pct": 7.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0739",
+    "prb_pct": 8.2,
+    "sinr_db": 15.4,
+    "bler_pct": 71.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0740",
+    "prb_pct": 55.7,
+    "sinr_db": 74.7,
+    "bler_pct": 3.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0741",
+    "prb_pct": 10.7,
+    "sinr_db": 0.5,
+    "bler_pct": 30.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0742",
+    "prb_pct": 33.8,
+    "sinr_db": 29.2,
+    "bler_pct": 1.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0743",
+    "prb_pct": 18.7,
+    "sinr_db": 44.9,
+    "bler_pct": 55.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0744",
+    "prb_pct": 37.6,
+    "sinr_db": 5.5,
+    "bler_pct": 3.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0745",
+    "prb_pct": 9.3,
+    "sinr_db": 59.8,
+    "bler_pct": 32.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0746",
+    "prb_pct": 35.8,
+    "sinr_db": 31.3,
+    "bler_pct": 3.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0747",
+    "prb_pct": 8.5,
+    "sinr_db": 90.1,
+    "bler_pct": 90.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0748",
+    "prb_pct": 83.3,
+    "sinr_db": 58.5,
+    "bler_pct": 1.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0749",
+    "prb_pct": 38.1,
+    "sinr_db": 13.9,
+    "bler_pct": 30.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0750",
+    "prb_pct": 44.4,
+    "sinr_db": 9.1,
+    "bler_pct": 4.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0751",
+    "prb_pct": 42.1,
+    "sinr_db": 48.4,
+    "bler_pct": 7.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0752",
+    "prb_pct": 25.1,
+    "sinr_db": 26.9,
+    "bler_pct": 6.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0753",
+    "prb_pct": 59.4,
+    "sinr_db": 19.6,
+    "bler_pct": 10.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0754",
+    "prb_pct": 29.4,
+    "sinr_db": 95.0,
+    "bler_pct": 3.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0755",
+    "prb_pct": 62.0,
+    "sinr_db": 80.4,
+    "bler_pct": 33.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0756",
+    "prb_pct": 31.8,
+    "sinr_db": 82.1,
+    "bler_pct": 8.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0757",
+    "prb_pct": 97.4,
+    "sinr_db": 13.6,
+    "bler_pct": 32.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0758",
+    "prb_pct": 80.8,
+    "sinr_db": 22.5,
+    "bler_pct": 3.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0759",
+    "prb_pct": 96.5,
+    "sinr_db": 96.9,
+    "bler_pct": 29.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0760",
+    "prb_pct": 60.6,
+    "sinr_db": 50.6,
+    "bler_pct": 5.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0761",
+    "prb_pct": 24.2,
+    "sinr_db": 37.6,
+    "bler_pct": 81.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0762",
+    "prb_pct": 36.4,
+    "sinr_db": 14.0,
+    "bler_pct": 5.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0763",
+    "prb_pct": 59.2,
+    "sinr_db": 54.6,
+    "bler_pct": 68.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0764",
+    "prb_pct": 49.0,
+    "sinr_db": 95.4,
+    "bler_pct": 4.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0765",
+    "prb_pct": 70.8,
+    "sinr_db": 43.8,
+    "bler_pct": 29.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0766",
+    "prb_pct": 60.4,
+    "sinr_db": 82.4,
+    "bler_pct": 8.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0767",
+    "prb_pct": 40.9,
+    "sinr_db": 49.9,
+    "bler_pct": 63.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0768",
+    "prb_pct": 24.4,
+    "sinr_db": 66.9,
+    "bler_pct": 7.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0769",
+    "prb_pct": 78.9,
+    "sinr_db": 7.4,
+    "bler_pct": 99.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0770",
+    "prb_pct": 43.3,
+    "sinr_db": 41.9,
+    "bler_pct": 5.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0771",
+    "prb_pct": 92.0,
+    "sinr_db": 69.2,
+    "bler_pct": 54.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0772",
+    "prb_pct": 68.3,
+    "sinr_db": 37.9,
+    "bler_pct": 9.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0773",
+    "prb_pct": 53.7,
+    "sinr_db": 63.8,
+    "bler_pct": 8.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0774",
+    "prb_pct": 66.5,
+    "sinr_db": 66.8,
+    "bler_pct": 3.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0775",
+    "prb_pct": 64.7,
+    "sinr_db": 4.4,
+    "bler_pct": 98.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0776",
+    "prb_pct": 59.2,
+    "sinr_db": 41.8,
+    "bler_pct": 7.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0777",
+    "prb_pct": 96.6,
+    "sinr_db": 43.0,
+    "bler_pct": 1.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0778",
+    "prb_pct": 25.7,
+    "sinr_db": 52.5,
+    "bler_pct": 5.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0779",
+    "prb_pct": 58.1,
+    "sinr_db": 57.5,
+    "bler_pct": 44.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0780",
+    "prb_pct": 36.3,
+    "sinr_db": 77.9,
+    "bler_pct": 5.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0781",
+    "prb_pct": 50.0,
+    "sinr_db": 34.5,
+    "bler_pct": 2.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0782",
+    "prb_pct": 13.4,
+    "sinr_db": 43.3,
+    "bler_pct": 9.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0783",
+    "prb_pct": 11.6,
+    "sinr_db": 94.1,
+    "bler_pct": 14.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0784",
+    "prb_pct": 30.0,
+    "sinr_db": 47.2,
+    "bler_pct": 2.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0785",
+    "prb_pct": 48.3,
+    "sinr_db": 47.6,
+    "bler_pct": 43.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0786",
+    "prb_pct": 60.7,
+    "sinr_db": 33.9,
+    "bler_pct": 3.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0787",
+    "prb_pct": 81.0,
+    "sinr_db": 11.5,
+    "bler_pct": 84.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0788",
+    "prb_pct": 56.8,
+    "sinr_db": 68.7,
+    "bler_pct": 1.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0789",
+    "prb_pct": 98.4,
+    "sinr_db": 24.4,
+    "bler_pct": 17.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0790",
+    "prb_pct": 17.8,
+    "sinr_db": 57.3,
+    "bler_pct": 9.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0791",
+    "prb_pct": 23.2,
+    "sinr_db": 40.5,
+    "bler_pct": 18.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0792",
+    "prb_pct": 56.2,
+    "sinr_db": 44.9,
+    "bler_pct": 0.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0793",
+    "prb_pct": 61.4,
+    "sinr_db": 19.7,
+    "bler_pct": 59.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0794",
+    "prb_pct": 36.1,
+    "sinr_db": 71.4,
+    "bler_pct": 2.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0795",
+    "prb_pct": 75.2,
+    "sinr_db": 80.9,
+    "bler_pct": 6.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0796",
+    "prb_pct": 13.1,
+    "sinr_db": 87.6,
+    "bler_pct": 1.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0797",
+    "prb_pct": 32.6,
+    "sinr_db": 45.8,
+    "bler_pct": 26.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0798",
+    "prb_pct": 74.0,
+    "sinr_db": 54.2,
+    "bler_pct": 6.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0799",
+    "prb_pct": 59.7,
+    "sinr_db": 61.1,
+    "bler_pct": 58.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0800",
+    "prb_pct": 32.8,
+    "sinr_db": 85.0,
+    "bler_pct": 6.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0801",
+    "prb_pct": 81.4,
+    "sinr_db": 70.6,
+    "bler_pct": 29.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0802",
+    "prb_pct": 54.2,
+    "sinr_db": 11.2,
+    "bler_pct": 1.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0803",
+    "prb_pct": 11.8,
+    "sinr_db": 30.5,
+    "bler_pct": 18.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0804",
+    "prb_pct": 60.5,
+    "sinr_db": 52.6,
+    "bler_pct": 4.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0805",
+    "prb_pct": 13.8,
+    "sinr_db": 38.4,
+    "bler_pct": 18.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0806",
+    "prb_pct": 55.8,
+    "sinr_db": 70.3,
+    "bler_pct": 6.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0807",
+    "prb_pct": 100.0,
+    "sinr_db": 55.5,
+    "bler_pct": 49.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0808",
+    "prb_pct": 16.2,
+    "sinr_db": 33.5,
+    "bler_pct": 4.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0809",
+    "prb_pct": 5.4,
+    "sinr_db": 35.9,
+    "bler_pct": 1.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0810",
+    "prb_pct": 15.9,
+    "sinr_db": 82.1,
+    "bler_pct": 9.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0811",
+    "prb_pct": 50.5,
+    "sinr_db": 49.5,
+    "bler_pct": 68.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0812",
+    "prb_pct": 38.3,
+    "sinr_db": 84.5,
+    "bler_pct": 4.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0813",
+    "prb_pct": 8.3,
+    "sinr_db": 3.1,
+    "bler_pct": 76.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0814",
+    "prb_pct": 28.4,
+    "sinr_db": 29.7,
+    "bler_pct": 5.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0815",
+    "prb_pct": 16.8,
+    "sinr_db": 45.7,
+    "bler_pct": 74.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0816",
+    "prb_pct": 66.3,
+    "sinr_db": 56.3,
+    "bler_pct": 1.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0817",
+    "prb_pct": 11.4,
+    "sinr_db": 77.5,
+    "bler_pct": 82.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0818",
+    "prb_pct": 34.3,
+    "sinr_db": 82.8,
+    "bler_pct": 0.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0819",
+    "prb_pct": 71.9,
+    "sinr_db": 54.6,
+    "bler_pct": 99.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0820",
+    "prb_pct": 13.2,
+    "sinr_db": 83.5,
+    "bler_pct": 7.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0821",
+    "prb_pct": 29.8,
+    "sinr_db": 99.9,
+    "bler_pct": 45.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0822",
+    "prb_pct": 32.9,
+    "sinr_db": 82.2,
+    "bler_pct": 4.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0823",
+    "prb_pct": 99.4,
+    "sinr_db": 77.6,
+    "bler_pct": 23.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0824",
+    "prb_pct": 69.9,
+    "sinr_db": 60.0,
+    "bler_pct": 3.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0825",
+    "prb_pct": 71.1,
+    "sinr_db": 63.3,
+    "bler_pct": 16.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0826",
+    "prb_pct": 16.1,
+    "sinr_db": 23.0,
+    "bler_pct": 2.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0827",
+    "prb_pct": 5.9,
+    "sinr_db": 35.1,
+    "bler_pct": 28.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0828",
+    "prb_pct": 48.1,
+    "sinr_db": 34.4,
+    "bler_pct": 7.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0829",
+    "prb_pct": 28.9,
+    "sinr_db": 26.7,
+    "bler_pct": 85.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0830",
+    "prb_pct": 83.8,
+    "sinr_db": 68.9,
+    "bler_pct": 1.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0831",
+    "prb_pct": 96.3,
+    "sinr_db": 78.6,
+    "bler_pct": 91.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0832",
+    "prb_pct": 84.4,
+    "sinr_db": 87.1,
+    "bler_pct": 1.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0833",
+    "prb_pct": 86.6,
+    "sinr_db": 25.0,
+    "bler_pct": 71.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0834",
+    "prb_pct": 71.3,
+    "sinr_db": 76.9,
+    "bler_pct": 6.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0835",
+    "prb_pct": 48.9,
+    "sinr_db": 57.7,
+    "bler_pct": 26.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0836",
+    "prb_pct": 38.1,
+    "sinr_db": 46.8,
+    "bler_pct": 6.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0837",
+    "prb_pct": 88.0,
+    "sinr_db": 9.3,
+    "bler_pct": 51.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0838",
+    "prb_pct": 27.3,
+    "sinr_db": 93.8,
+    "bler_pct": 3.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0839",
+    "prb_pct": 95.0,
+    "sinr_db": 32.7,
+    "bler_pct": 0.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0840",
+    "prb_pct": 66.9,
+    "sinr_db": 74.1,
+    "bler_pct": 7.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0841",
+    "prb_pct": 45.8,
+    "sinr_db": 66.4,
+    "bler_pct": 35.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0842",
+    "prb_pct": 10.1,
+    "sinr_db": 54.8,
+    "bler_pct": 2.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0843",
+    "prb_pct": 43.0,
+    "sinr_db": 21.2,
+    "bler_pct": 26.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0844",
+    "prb_pct": 71.3,
+    "sinr_db": 35.8,
+    "bler_pct": 5.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0845",
+    "prb_pct": 56.6,
+    "sinr_db": 48.5,
+    "bler_pct": 34.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0846",
+    "prb_pct": 59.6,
+    "sinr_db": 7.7,
+    "bler_pct": 1.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0847",
+    "prb_pct": 78.4,
+    "sinr_db": 46.0,
+    "bler_pct": 12.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0848",
+    "prb_pct": 73.6,
+    "sinr_db": 45.8,
+    "bler_pct": 0.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0849",
+    "prb_pct": 95.8,
+    "sinr_db": 20.2,
+    "bler_pct": 68.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0850",
+    "prb_pct": 15.6,
+    "sinr_db": 66.0,
+    "bler_pct": 1.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0851",
+    "prb_pct": 93.3,
+    "sinr_db": 27.4,
+    "bler_pct": 65.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0852",
+    "prb_pct": 25.0,
+    "sinr_db": 39.1,
+    "bler_pct": 9.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0853",
+    "prb_pct": 16.6,
+    "sinr_db": 39.6,
+    "bler_pct": 30.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0854",
+    "prb_pct": 61.0,
+    "sinr_db": 25.7,
+    "bler_pct": 6.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0855",
+    "prb_pct": 70.4,
+    "sinr_db": 0.1,
+    "bler_pct": 47.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0856",
+    "prb_pct": 15.6,
+    "sinr_db": 24.9,
+    "bler_pct": 6.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0857",
+    "prb_pct": 0.9,
+    "sinr_db": 69.6,
+    "bler_pct": 81.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0858",
+    "prb_pct": 84.1,
+    "sinr_db": 44.0,
+    "bler_pct": 1.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0859",
+    "prb_pct": 7.1,
+    "sinr_db": 38.3,
+    "bler_pct": 73.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0860",
+    "prb_pct": 13.2,
+    "sinr_db": 33.4,
+    "bler_pct": 8.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0861",
+    "prb_pct": 13.7,
+    "sinr_db": 77.3,
+    "bler_pct": 75.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0862",
+    "prb_pct": 15.7,
+    "sinr_db": 99.3,
+    "bler_pct": 1.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0863",
+    "prb_pct": 53.1,
+    "sinr_db": 0.8,
+    "bler_pct": 65.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0864",
+    "prb_pct": 40.2,
+    "sinr_db": 73.1,
+    "bler_pct": 6.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0865",
+    "prb_pct": 15.1,
+    "sinr_db": 41.2,
+    "bler_pct": 68.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0866",
+    "prb_pct": 73.8,
+    "sinr_db": 11.4,
+    "bler_pct": 1.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0867",
+    "prb_pct": 75.2,
+    "sinr_db": 59.0,
+    "bler_pct": 38.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0868",
+    "prb_pct": 82.1,
+    "sinr_db": 33.5,
+    "bler_pct": 1.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0869",
+    "prb_pct": 27.7,
+    "sinr_db": 8.4,
+    "bler_pct": 55.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0870",
+    "prb_pct": 53.0,
+    "sinr_db": 61.9,
+    "bler_pct": 7.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0871",
+    "prb_pct": 69.0,
+    "sinr_db": 84.8,
+    "bler_pct": 65.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0872",
+    "prb_pct": 29.1,
+    "sinr_db": 53.2,
+    "bler_pct": 5.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0873",
+    "prb_pct": 74.8,
+    "sinr_db": 29.6,
+    "bler_pct": 5.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0874",
+    "prb_pct": 76.8,
+    "sinr_db": 95.6,
+    "bler_pct": 4.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0875",
+    "prb_pct": 11.3,
+    "sinr_db": 50.0,
+    "bler_pct": 59.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0876",
+    "prb_pct": 47.3,
+    "sinr_db": 97.8,
+    "bler_pct": 9.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0877",
+    "prb_pct": 93.4,
+    "sinr_db": 13.2,
+    "bler_pct": 86.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0878",
+    "prb_pct": 50.5,
+    "sinr_db": 38.4,
+    "bler_pct": 6.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0879",
+    "prb_pct": 76.3,
+    "sinr_db": 95.4,
+    "bler_pct": 77.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0880",
+    "prb_pct": 6.3,
+    "sinr_db": 9.6,
+    "bler_pct": 2.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0881",
+    "prb_pct": 4.0,
+    "sinr_db": 6.0,
+    "bler_pct": 78.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0882",
+    "prb_pct": 45.5,
+    "sinr_db": 64.0,
+    "bler_pct": 5.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0883",
+    "prb_pct": 41.5,
+    "sinr_db": 70.2,
+    "bler_pct": 8.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0884",
+    "prb_pct": 47.9,
+    "sinr_db": 62.8,
+    "bler_pct": 2.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0885",
+    "prb_pct": 31.0,
+    "sinr_db": 51.1,
+    "bler_pct": 20.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0886",
+    "prb_pct": 69.6,
+    "sinr_db": 55.0,
+    "bler_pct": 3.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0887",
+    "prb_pct": 63.4,
+    "sinr_db": 83.5,
+    "bler_pct": 68.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0888",
+    "prb_pct": 10.3,
+    "sinr_db": 70.8,
+    "bler_pct": 7.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0889",
+    "prb_pct": 84.6,
+    "sinr_db": 5.8,
+    "bler_pct": 8.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0890",
+    "prb_pct": 39.8,
+    "sinr_db": 47.0,
+    "bler_pct": 6.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0891",
+    "prb_pct": 30.9,
+    "sinr_db": 74.2,
+    "bler_pct": 74.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0892",
+    "prb_pct": 14.6,
+    "sinr_db": 71.7,
+    "bler_pct": 7.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0893",
+    "prb_pct": 16.4,
+    "sinr_db": 95.3,
+    "bler_pct": 52.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0894",
+    "prb_pct": 67.6,
+    "sinr_db": 72.9,
+    "bler_pct": 1.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0895",
+    "prb_pct": 12.7,
+    "sinr_db": 78.1,
+    "bler_pct": 26.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0896",
+    "prb_pct": 75.9,
+    "sinr_db": 77.8,
+    "bler_pct": 0.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0897",
+    "prb_pct": 80.7,
+    "sinr_db": 27.2,
+    "bler_pct": 6.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0898",
+    "prb_pct": 62.0,
+    "sinr_db": 58.9,
+    "bler_pct": 0.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0899",
+    "prb_pct": 45.5,
+    "sinr_db": 36.0,
+    "bler_pct": 50.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0900",
+    "prb_pct": 50.4,
+    "sinr_db": 38.7,
+    "bler_pct": 2.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0901",
+    "prb_pct": 10.3,
+    "sinr_db": 57.4,
+    "bler_pct": 72.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0902",
+    "prb_pct": 23.3,
+    "sinr_db": 52.4,
+    "bler_pct": 0.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0903",
+    "prb_pct": 86.3,
+    "sinr_db": 24.5,
+    "bler_pct": 47.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0904",
+    "prb_pct": 35.6,
+    "sinr_db": 17.6,
+    "bler_pct": 9.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0905",
+    "prb_pct": 85.7,
+    "sinr_db": 55.3,
+    "bler_pct": 91.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0906",
+    "prb_pct": 64.3,
+    "sinr_db": 43.7,
+    "bler_pct": 3.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0907",
+    "prb_pct": 41.6,
+    "sinr_db": 72.0,
+    "bler_pct": 27.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0908",
+    "prb_pct": 11.2,
+    "sinr_db": 39.2,
+    "bler_pct": 5.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0909",
+    "prb_pct": 90.2,
+    "sinr_db": 17.9,
+    "bler_pct": 80.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0910",
+    "prb_pct": 83.5,
+    "sinr_db": 95.5,
+    "bler_pct": 0.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0911",
+    "prb_pct": 46.5,
+    "sinr_db": 28.2,
+    "bler_pct": 84.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0912",
+    "prb_pct": 31.2,
+    "sinr_db": 56.6,
+    "bler_pct": 0.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0913",
+    "prb_pct": 20.1,
+    "sinr_db": 56.4,
+    "bler_pct": 30.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0914",
+    "prb_pct": 54.8,
+    "sinr_db": 48.0,
+    "bler_pct": 5.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0915",
+    "prb_pct": 49.3,
+    "sinr_db": 77.3,
+    "bler_pct": 19.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0916",
+    "prb_pct": 77.0,
+    "sinr_db": 76.8,
+    "bler_pct": 2.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0917",
+    "prb_pct": 0.6,
+    "sinr_db": 41.0,
+    "bler_pct": 23.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0918",
+    "prb_pct": 32.7,
+    "sinr_db": 84.4,
+    "bler_pct": 8.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0919",
+    "prb_pct": 95.1,
+    "sinr_db": 0.1,
+    "bler_pct": 65.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0920",
+    "prb_pct": 72.9,
+    "sinr_db": 73.5,
+    "bler_pct": 1.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0921",
+    "prb_pct": 53.0,
+    "sinr_db": 23.8,
+    "bler_pct": 49.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0922",
+    "prb_pct": 9.8,
+    "sinr_db": 99.7,
+    "bler_pct": 7.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0923",
+    "prb_pct": 9.3,
+    "sinr_db": 92.1,
+    "bler_pct": 89.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0924",
+    "prb_pct": 46.6,
+    "sinr_db": 71.0,
+    "bler_pct": 3.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0925",
+    "prb_pct": 97.5,
+    "sinr_db": 8.5,
+    "bler_pct": 9.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0926",
+    "prb_pct": 15.7,
+    "sinr_db": 82.5,
+    "bler_pct": 0.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0927",
+    "prb_pct": 56.8,
+    "sinr_db": 43.5,
+    "bler_pct": 96.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0928",
+    "prb_pct": 23.9,
+    "sinr_db": 28.3,
+    "bler_pct": 3.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0929",
+    "prb_pct": 80.1,
+    "sinr_db": 70.1,
+    "bler_pct": 73.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0930",
+    "prb_pct": 30.4,
+    "sinr_db": 29.4,
+    "bler_pct": 0.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0931",
+    "prb_pct": 20.3,
+    "sinr_db": 78.0,
+    "bler_pct": 58.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0932",
+    "prb_pct": 17.4,
+    "sinr_db": 18.9,
+    "bler_pct": 4.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0933",
+    "prb_pct": 40.7,
+    "sinr_db": 53.6,
+    "bler_pct": 96.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0934",
+    "prb_pct": 21.6,
+    "sinr_db": 32.9,
+    "bler_pct": 2.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0935",
+    "prb_pct": 12.0,
+    "sinr_db": 15.8,
+    "bler_pct": 68.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0936",
+    "prb_pct": 71.1,
+    "sinr_db": 70.6,
+    "bler_pct": 0.4,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0937",
+    "prb_pct": 83.6,
+    "sinr_db": 32.8,
+    "bler_pct": 9.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0938",
+    "prb_pct": 24.9,
+    "sinr_db": 37.5,
+    "bler_pct": 5.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0939",
+    "prb_pct": 67.7,
+    "sinr_db": 26.0,
+    "bler_pct": 99.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0940",
+    "prb_pct": 7.5,
+    "sinr_db": 42.2,
+    "bler_pct": 4.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0941",
+    "prb_pct": 74.8,
+    "sinr_db": 25.0,
+    "bler_pct": 46.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0942",
+    "prb_pct": 69.3,
+    "sinr_db": 16.6,
+    "bler_pct": 0.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0943",
+    "prb_pct": 83.0,
+    "sinr_db": 98.3,
+    "bler_pct": 13.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0944",
+    "prb_pct": 70.9,
+    "sinr_db": 39.1,
+    "bler_pct": 6.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0945",
+    "prb_pct": 64.5,
+    "sinr_db": 58.2,
+    "bler_pct": 25.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0946",
+    "prb_pct": 70.0,
+    "sinr_db": 5.1,
+    "bler_pct": 0.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0947",
+    "prb_pct": 90.2,
+    "sinr_db": 44.3,
+    "bler_pct": 12.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0948",
+    "prb_pct": 77.4,
+    "sinr_db": 83.4,
+    "bler_pct": 3.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0949",
+    "prb_pct": 4.3,
+    "sinr_db": 46.1,
+    "bler_pct": 16.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0950",
+    "prb_pct": 50.9,
+    "sinr_db": 82.7,
+    "bler_pct": 3.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0951",
+    "prb_pct": 2.9,
+    "sinr_db": 68.3,
+    "bler_pct": 17.3,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0952",
+    "prb_pct": 22.2,
+    "sinr_db": 21.2,
+    "bler_pct": 2.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0953",
+    "prb_pct": 88.3,
+    "sinr_db": 3.5,
+    "bler_pct": 61.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0954",
+    "prb_pct": 24.7,
+    "sinr_db": 31.6,
+    "bler_pct": 4.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0955",
+    "prb_pct": 55.1,
+    "sinr_db": 6.1,
+    "bler_pct": 28.0,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0956",
+    "prb_pct": 16.0,
+    "sinr_db": 22.3,
+    "bler_pct": 8.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0957",
+    "prb_pct": 52.6,
+    "sinr_db": 63.1,
+    "bler_pct": 80.2,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0958",
+    "prb_pct": 68.6,
+    "sinr_db": 99.0,
+    "bler_pct": 7.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0959",
+    "prb_pct": 35.9,
+    "sinr_db": 54.5,
+    "bler_pct": 48.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0960",
+    "prb_pct": 78.0,
+    "sinr_db": 51.7,
+    "bler_pct": 3.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0961",
+    "prb_pct": 18.0,
+    "sinr_db": 31.9,
+    "bler_pct": 21.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0962",
+    "prb_pct": 76.7,
+    "sinr_db": 78.5,
+    "bler_pct": 0.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0963",
+    "prb_pct": 99.2,
+    "sinr_db": 52.9,
+    "bler_pct": 76.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0964",
+    "prb_pct": 85.0,
+    "sinr_db": 97.5,
+    "bler_pct": 1.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0965",
+    "prb_pct": 65.7,
+    "sinr_db": 26.7,
+    "bler_pct": 81.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0966",
+    "prb_pct": 78.4,
+    "sinr_db": 8.4,
+    "bler_pct": 10.0,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0967",
+    "prb_pct": 21.9,
+    "sinr_db": 84.7,
+    "bler_pct": 79.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0968",
+    "prb_pct": 33.4,
+    "sinr_db": 84.4,
+    "bler_pct": 8.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0969",
+    "prb_pct": 17.6,
+    "sinr_db": 59.3,
+    "bler_pct": 80.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0970",
+    "prb_pct": 60.8,
+    "sinr_db": 91.7,
+    "bler_pct": 0.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0971",
+    "prb_pct": 70.1,
+    "sinr_db": 94.8,
+    "bler_pct": 56.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0972",
+    "prb_pct": 50.0,
+    "sinr_db": 21.3,
+    "bler_pct": 9.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0973",
+    "prb_pct": 88.2,
+    "sinr_db": 49.2,
+    "bler_pct": 30.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0974",
+    "prb_pct": 44.2,
+    "sinr_db": 11.8,
+    "bler_pct": 2.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0975",
+    "prb_pct": 21.9,
+    "sinr_db": 52.6,
+    "bler_pct": 0.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0976",
+    "prb_pct": 78.4,
+    "sinr_db": 22.5,
+    "bler_pct": 1.3,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0977",
+    "prb_pct": 71.7,
+    "sinr_db": 91.9,
+    "bler_pct": 84.4,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0978",
+    "prb_pct": 30.9,
+    "sinr_db": 5.1,
+    "bler_pct": 5.9,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0979",
+    "prb_pct": 91.7,
+    "sinr_db": 77.4,
+    "bler_pct": 84.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0980",
+    "prb_pct": 73.9,
+    "sinr_db": 96.2,
+    "bler_pct": 3.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0981",
+    "prb_pct": 94.2,
+    "sinr_db": 39.6,
+    "bler_pct": 10.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0982",
+    "prb_pct": 29.1,
+    "sinr_db": 16.2,
+    "bler_pct": 1.6,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0983",
+    "prb_pct": 94.9,
+    "sinr_db": 79.2,
+    "bler_pct": 96.1,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0984",
+    "prb_pct": 56.9,
+    "sinr_db": 19.9,
+    "bler_pct": 9.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0985",
+    "prb_pct": 69.4,
+    "sinr_db": 92.9,
+    "bler_pct": 78.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0986",
+    "prb_pct": 22.9,
+    "sinr_db": 60.1,
+    "bler_pct": 1.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0987",
+    "prb_pct": 30.7,
+    "sinr_db": 68.8,
+    "bler_pct": 12.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0988",
+    "prb_pct": 63.3,
+    "sinr_db": 95.0,
+    "bler_pct": 9.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0989",
+    "prb_pct": 39.2,
+    "sinr_db": 99.4,
+    "bler_pct": 96.5,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0990",
+    "prb_pct": 7.6,
+    "sinr_db": 61.4,
+    "bler_pct": 9.2,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0991",
+    "prb_pct": 96.8,
+    "sinr_db": 22.1,
+    "bler_pct": 56.6,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0992",
+    "prb_pct": 79.9,
+    "sinr_db": 16.6,
+    "bler_pct": 7.5,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0993",
+    "prb_pct": 23.8,
+    "sinr_db": 98.2,
+    "bler_pct": 16.8,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0994",
+    "prb_pct": 75.8,
+    "sinr_db": 11.6,
+    "bler_pct": 7.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0995",
+    "prb_pct": 63.9,
+    "sinr_db": 88.7,
+    "bler_pct": 44.7,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-0996",
+    "prb_pct": 26.2,
+    "sinr_db": 27.2,
+    "bler_pct": 0.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0997",
+    "prb_pct": 25.7,
+    "sinr_db": 10.8,
+    "bler_pct": 0.1,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0998",
+    "prb_pct": 35.9,
+    "sinr_db": 74.1,
+    "bler_pct": 9.7,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-0999",
+    "prb_pct": 88.5,
+    "sinr_db": 49.3,
+    "bler_pct": 37.9,
+    "status": "congestion_interference"
+  },
+  {
+    "cell_id": "GNB-BLR-1000",
+    "prb_pct": 48.7,
+    "sinr_db": 12.8,
+    "bler_pct": 4.8,
+    "status": "ok"
+  },
+  {
+    "cell_id": "GNB-BLR-FAULT-NAN",
+    "prb_pct": "NaN",
+    "sinr_db": 12.0,
+    "bler_pct": 1.5,
+    "status": "fault"
+  },
+  {
+    "cell_id": "GNB-BLR-FAULT-NULL",
+    "prb_pct": 55.0,
+    "sinr_db": null,
+    "bler_pct": 2.0,
+    "status": "fault"
+  },
+  {
+    "cell_id": "GNB-BLR-FAULT-RANGE",
+    "prb_pct": 145.0,
+    "sinr_db": 10.0,
+    "bler_pct": 1.0,
+    "status": "fault"
+  }
 ]

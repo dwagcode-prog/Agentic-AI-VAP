@@ -36,12 +36,34 @@ def _llm_decide(goal: str, trace: list[dict], precedents: list[dict]) -> dict:
                 "content": (
                     "Output ONLY a single raw JSON object starting with '{' and ending with '}'. "
                     "Never write text outside JSON. "
-                    'Schema: {"thought": "...", "tool": "list_dir|read_kpis|query_sla|write_report|FINAL_ANSWER", "args": {...}}. '
-                    "Tools: list_dir(directory), read_kpis(filepath), query_sla(query_text), write_report(filepath, content), FINAL_ANSWER(). "
+                    'Schema: {"thought": "...", "tool": "list_dir|read_kpis|query_sla|write_report|check_link_budget|rank_pareto_cells|FINAL_ANSWER", "args": {...}}. '
+                    "Tools: list_dir(directory), read_kpis(filepath), query_sla(query_text), write_report(filepath, content), "
+                    "check_link_budget(tx_power_dbm, path_loss_db, rx_sens_dbm, margin_target_db), rank_pareto_cells(filepath, top_n), FINAL_ANSWER(). "
                     "Use relative workspace paths (e.g. 'data', 'out/nr_report.md') and keep report under 150 words."
                 ),
             },
-            {"role": "user", "content": json.dumps({"goal": goal, "precedents": precedents, "trace": trace[-5:]})},
+            {
+                "role": "user",
+                "content": json.dumps(
+                    {
+                        "goal": goal,
+                        "precedents": precedents[-3:],
+                        "trace": [
+                            {
+                                **row,
+                                "observation": (
+                                    obs_str[:1200] + f"... [truncated {len(obs_str) - 1200} chars]"
+                                    if len(obs_str := json.dumps(row.get("observation"))) > 1200
+                                    else row.get("observation")
+                                ),
+                            }
+                            for row in history[-5:]
+                        ]
+                        if (history := trace)
+                        else [],
+                    }
+                ),
+            },
         ],
         "temperature": 0.1,
         "max_tokens": 550,
@@ -63,14 +85,27 @@ def _llm_decide(goal: str, trace: list[dict], precedents: list[dict]) -> dict:
             json=req_body,
             timeout=30,
         )
-        if resp.status_code not in (400, 429) or attempt == 3:
-            break
-        wait_s = min(float(resp.headers.get("Retry-After", 4 * (attempt + 1))), 25.0) if resp.status_code == 429 else 1.0
-        time.sleep(wait_s)
-    resp.raise_for_status()
-    raw = resp.json()["choices"][0]["message"]["content"].strip()
-    start, end = raw.find("{"), raw.rfind("}")
-    return json.loads(raw[start : end + 1] if start != -1 and end > start else raw)
+        if resp.status_code in (400, 429) and attempt < 3:
+            if resp.status_code == 429:
+                retry_after = resp.headers.get("Retry-After")
+                try:
+                    wait_s = min(float(retry_after) if retry_after else float(4 * (2**attempt)), 25.0)
+                except ValueError:
+                    wait_s = min(float(4 * (2**attempt)), 25.0)
+            else:
+                wait_s = min(1.0 * (attempt + 1), 5.0)
+            time.sleep(wait_s)
+            continue
+        resp.raise_for_status()
+        raw = resp.json()["choices"][0]["message"]["content"].strip()
+        start, end = raw.find("{"), raw.rfind("}")
+        try:
+            return json.loads(raw[start : end + 1] if start != -1 and end > start else raw)
+        except json.JSONDecodeError:
+            if attempt == 3:
+                raise
+            time.sleep(1.0 * (attempt + 1))
+    raise RuntimeError("Groq decision retries exhausted.")
 
 
 def _mock_decide(step: int, trace: list[dict], precedents: list[dict], kpi_rel: str) -> dict:
@@ -96,11 +131,12 @@ def _mock_decide(step: int, trace: list[dict], precedents: list[dict], kpi_rel: 
         return {"thought": "Lookup 5G NR PRB congestion and SINR thresholds.", "tool": "query_sla", "args": {"query_text": "PRB utilization and SINR threshold"}}
 
     degraded = [r["cell_id"] for r in records if r.get("prb_pct", 0) > 85 or r.get("sinr_db", 20) < 3.0 or r.get("bler_pct", 0) > 10]
+    degraded_preview = ", ".join(degraded[:10]) + (f" (+{len(degraded) - 10} more)" if len(degraded) > 10 else "")
     report = (
         "# 5G NR gNodeB Triage Report\n\n"
         f"- **Valid Cells Analyzed**: {len(records)}\n"
         f"- **Quarantined Corrupt Rows**: {len(quarantined)}\n"
-        f"- **Degraded Cells**: {', '.join(degraded) if degraded else 'None'}\n"
+        f"- **Degraded Cells ({len(degraded)})**: {degraded_preview if degraded else 'None'}\n"
     )
     return {"thought": "Write 5G NR triage Markdown report.", "tool": "write_report", "args": {"filepath": "out/nr_report.md", "content": report}}
 
